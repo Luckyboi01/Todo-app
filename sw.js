@@ -1,6 +1,6 @@
 // Only shipped app files enter the cache. No task data, user URLs or external requests.
-const VERSION='zadlist-static-24660031759f346c';
-const files=["/","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-1a7afe611f9e478a.js","/assets/zadlist-af3d6c7d2cec90df.css","/assets/zadlist-b9f1f848616d37a8.css","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
+const VERSION='zadlist-static-77d8f23b0fbe034b';
+const files=["/","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-af3d6c7d2cec90df.css","/assets/zadlist-f26d075b9e06da67.css","/assets/zadlist-ff139175d763c2a5.js","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(VERSION);
  await cache.addAll(files.map(path=>new Request(path,{cache:'reload'})));

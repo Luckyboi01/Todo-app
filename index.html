@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="assets/zadlist-b9f1f848616d37a8.css">
+<link rel="stylesheet" href="assets/zadlist-f26d075b9e06da67.css">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -46,7 +46,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.5</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.6</small></button></div>
 </aside>
 <main>
 <div id="notice" role="alert" hidden></div>
@@ -204,6 +204,7 @@
 <button class="primary" type="submit">Add task</button>
 </form>
 <button id="suggest-date" type="button" hidden></button>
+<button id="my-day" hidden><span>✦ &nbsp; My Day</span><span id="day-status"></span><span aria-hidden="true">›</span></button>
 <div class="list-head">
 <h2 id="section"></h2><span id="count"></span>
 <label class="sort"><i data-i="sort"></i><span id="sort-label">Newest first</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">Newest first</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
@@ -230,6 +231,18 @@
 <div id="temp-subs"></div><p id="edit-error" role="alert"></p>
 <div class="dialog-actions"><button class="plain" data-close>Cancel</button><button data-action="saveTask" class="primary">Save task</button></div>
 </dialog>
+<dialog id="focus-overlay">
+<div class="dialog-title"><h2>My Day</h2><button class="icon" data-close data-i="close" aria-label="Close My Day"></button></div>
+<p>Pick up to three tasks for today. Their due dates stay the same.</p>
+<input type="search" id="pick-search" placeholder="Find an open task" aria-label="Find an open task">
+<div id="picks"></div><p id="pick-note" role="status"></p>
+<div class="dialog-actions"><button data-close class="plain">Cancel</button><button id="pick-save" class="primary">Save priorities</button></div>
+</dialog>
+<dialog id="bin-overlay">
+<div class="dialog-title"><h2>Recently deleted</h2><button class="icon" data-close aria-label="Close recently deleted" data-i="close"></button></div>
+<p>The last 20 deleted tasks stay here on this device until replaced or cleared. Backups exclude them.</p>
+<div id="bin-items"></div><button id="empty-bin" class="wide danger">Empty trash</button>
+</dialog>
 <dialog id="settings-overlay">
 <div class="dialog-title"><h2>Settings</h2><button class="icon" data-close aria-label="Close settings" data-i="close"></button></div>
 <p>Tasks are saved in this browser. Download a backup before switching devices or clearing site data.</p>
@@ -237,10 +250,11 @@
 <button class="primary wide" data-action="backup">Download backup</button>
 <button class="plain wide" data-action="restore">Restore backup</button>
 <input type="file" accept=".json,application/json" id="restore-file" hidden><p id="restore-msg" role="status"></p>
+<button id="open-bin" class="wide">Recently deleted</button>
 <hr><button class="plain wide" data-action="resetXP">Reset level and XP</button>
 <button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
 <hr><button id="ad-choice" class="plain wide">Hide demo banner</button><p id="ad-info">This sample runs locally. No ad network is contacted.</p>
-<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.5</small></div>
+<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.6</small></div>
 </dialog>
 <dialog id="roadmap-overlay">
 <div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
@@ -400,6 +414,7 @@
 </button></div>
 <div class="pet-title"><strong id="pet-name"></strong><button class="icon" id="rename" data-i="edit" aria-label="Rename cat"></button></div>
 <form id="rename-form" hidden><input id="name-input" maxlength="18" aria-label="New name" required><button class="plain">Save</button><button class="icon" type="button" id="cancel-name" aria-label="Cancel rename" data-i="close"></button></form>
+<p id="garden-status"></p>
 <p id="pet-says" role="status"></p>
 <div class="pet-actions"><button class="primary" id="feed"><i data-i="fish"></i><span id="feed-text"></span></button><button class="plain" id="see-missions">Missions</button></div>
 <div class="closet-title"><b>Accessories</b><small id="fed"></small></div>
@@ -407,5 +422,5 @@
 <p id="closet-help" class="fine"></p>
 </dialog>
 <noscript>Please enable JavaScript to use ZadList.</noscript>
-<script src="assets/zadlist-1a7afe611f9e478a.js" defer></script>
+<script src="assets/zadlist-ff139175d763c2a5.js" defer></script>
 </body></html>
