@@ -1,0 +1,42 @@
+@font-face{font-family:DM;src:url('/dm-sans.woff2') format('woff2');font-weight:100 1000;font-display:swap}
+*{box-sizing:border-box}
+:root{--bg:#f7faf7;--paper:white;--text:#1c322c;--muted:#465f55;--brand:#0f7051;--line:#dbe7df;--tint:#e6f6ec}
+body{margin:auto;padding:0 20px;max-width:800px;font:16px/1.6 DM,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+header,footer,.brand{display:flex;align-items:center;gap:10px}
+header,footer{justify-content:space-between;padding:24px 0;font-size:14px}
+footer{border-top:1px solid var(--line);flex-wrap:wrap;margin:36px 0;gap:16px}
+a{color:var(--brand);font-weight:650;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:4px}
+.brand{font-size:23px;letter-spacing:-1px;color:var(--text);text-decoration:none}
+[aria-current]{color:var(--muted);text-decoration:none}
+.intro,article{border-radius:21px;padding:clamp(20px,5vw,36px);margin-bottom:20px}
+.intro{color:#163f35;background:linear-gradient(90deg,#e2f4e9 15%,#e2f4e9ee 52%,transparent 96%),#e2f4e9 url('/alpine.svg') right center/auto 100% no-repeat}
+.intro p{max-width:65%;color:inherit}
+.intro div,.tag{font-size:12px;font-weight:750;letter-spacing:1.3px}
+.tag{text-transform:uppercase;color:var(--brand)}
+h1,h2{line-height:1.16;margin:10px 0;letter-spacing:-.04em}
+h1{font-size:clamp(30px,5vw,42px)}
+h2{font-size:25px}
+p{color:var(--muted);margin:12px 0 0}
+article,details{background:var(--paper);border:1px solid var(--line)}
+article h2:first-child{margin-top:0}
+p+h2,#faq{margin-top:34px}
+ul{padding:16px 18px;background:var(--tint);border-radius:14px}
+li{display:flex;align-items:baseline;gap:12px;padding:4px 0}
+li:before{content:'';flex:none;width:10px;height:10px;border:2px solid var(--brand);border-radius:4px}
+.action{display:inline-block;background:#137554;color:white;text-decoration:none;padding:11px 20px;border-radius:11px;font-size:15px;margin-top:6px}
+.action:hover{background:#09523b}
+p+.action,article>p+a{display:inline-block;margin-top:20px}
+details{padding:0 18px;border-radius:13px;margin:8px 0}
+summary{cursor:pointer;padding:16px 0;font-weight:650}
+summary::marker{color:var(--brand)}
+details p{margin:0 0 20px}
+@media(max-width:600px){body{padding:0 14px}.intro{background:linear-gradient(#e2f4e9 50%,transparent 95%),#e2f4e9 url('/alpine.svg') right bottom/auto 150px no-repeat;padding-bottom:94px}.intro p{max-width:100%}footer{justify-content:flex-start}.brand{font-size:21px}}
+@media(prefers-color-scheme:dark){:root{--bg:#14211d;--paper:#1e2d28;--text:#f2faf5;--muted:#c0d2ca;--brand:#89dfb4;--line:#385348;--tint:#263c32}}
+h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline}ol{padding-left:1.4em}li::marker{color:var(--brand)}.intro p{max-width:65ch}
+
+[data-sponsor]{text-align:center;margin:24px auto;color:var(--muted);font-size:12px}
+[data-sponsor]::before{content:"Advertisement"}
+[data-sponsor] iframe{display:block;border:none;width:100%;height:250px;margin:auto}
+[data-sponsor=rectangle]{width:300px;position:relative;left:50%;margin-left:-150px}
