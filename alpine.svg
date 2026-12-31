@@ -31,22 +31,6 @@
 <path d="M158 158q120-35 232 10l84 32H137z" fill="#588e58"/>
 <path d="M311 200q130-19 218-46 118-32 251-17v63z" fill="#b7d570"/>
 <path d="M369 200q100-18 169-38 100-31 242-17v55z" fill="url(#bank)"/>
-<ellipse cx="621" cy="167" rx="63" ry="8" fill="#376a48" opacity=".42"/>
-<!-- A calico cat watching the valley -->
-<g stroke="#493d34" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
- <path d="M646 150q13 7 26 4c19-4 32 10 20 19-9 7-34 0-48-2-17-2-18-18 2-21Z" fill="#e49449"/>
- <path d="M678 155q21-2 17 12-1 9-19 8 9-9 2-20" fill="#fff6dd" stroke="none"/>
- <path d="M657 154q7 7 1 18m9-17q8 8 2 18" fill="none" stroke="#aa5938" stroke-width="5"/>
- <path d="M590 113q-7 20-6 39-10 1-9 9 2 7 19 5 55 8 65-7 5-21-25-50Z" fill="#fff7e6"/>
- <path d="M629 114q-17 6-10 21t23 9q8-1 15 4-4-16-24-36" fill="#e99a51" stroke="none"/>
- <path d="M592 155q-2-16 2-22m20 33q-7-9 4-15" fill="none"/>
- <path d="M587 108q14 9 50-3l3 9q-10 11-53 4z" fill="#eb7041"/>
- <path d="M578 85l2-31 21 13q10-4 22-1l22-15 1 30q10 26-20 31-28 6-44-4-13-8-4-23Z" fill="#fff5de"/>
- <path d="M580 82l2-25 18 12q-4 15-20 13M607 66q10 0 16 2l20-14 2 28q5 13-4 21-10 5-18-10-19 3-16-27" stroke="none" fill="#eb9a4d"/>
- <path d="M582 73l1-11 9 8Z" stroke="none" fill="#ce7050"/>
- <path d="M615 67l2 10m7-9 2 7" stroke="#b9613a" stroke-width="4"/>
- <path d="M582 91v3m-8 3-8-2m8 6-7 3" fill="none"/>
-</g>
 <path d="M690 200q8-33 40-26-3-28 23-23 8-23 27-24v73zm-313 0q5-15 25-13 4-20 25-15 15-13 22 4 22-5 27 24z" fill="#286a4f"/>
 <g fill="#cfe27e"><path d="M485 195l-6-13 11 10 6-16-1 16 11-8-7 12zm216-28-4-15 9 10 5-20v17l11-6-10 14zm-163 10-6-9 10 5 3-12 2 14z"/></g>
 <use href="#flower" x="516" y="174"/><use href="#flower" x="558" y="165"/><use href="#flower" x="568" y="180"/><use href="#flower" x="645" y="184"/><use href="#flower" x="714" y="169"/><use href="#flower" x="735" y="182"/>

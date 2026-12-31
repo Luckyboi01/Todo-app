@@ -1,7 +1,7 @@
 {
   "name": "ZadList - Gamified To-Do List",
   "short_name": "ZadList",
-  "description": "Free gamified to-do list app with XP rewards, subtasks, categories and productivity tools.",
+  "description": "Free gamified to-do list app with XP rewards, daily missions, streaks and a pet cat.",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
