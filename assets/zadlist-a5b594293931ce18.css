@@ -34,3 +34,4 @@ summary::marker{color:var(--brand)}
 details p{margin:0 0 20px}
 @media(max-width:600px){body{padding:0 14px}.intro{background:linear-gradient(#e2f4e9 50%,transparent 95%),#e2f4e9 url('/alpine.svg') right bottom/auto 150px no-repeat;padding-bottom:94px}.intro p{max-width:100%}footer{justify-content:flex-start}.brand{font-size:21px}}
 @media(prefers-color-scheme:dark){:root{--bg:#14211d;--paper:#1e2d28;--text:#f2faf5;--muted:#c0d2ca;--brand:#89dfb4;--line:#385348;--tint:#263c32}}
+h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline}ol{padding-left:1.4em}li::marker{color:var(--brand)}.intro p{max-width:65ch}

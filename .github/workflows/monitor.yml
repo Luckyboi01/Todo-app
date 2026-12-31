@@ -1,0 +1,29 @@
+name: ZadList production check
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: zadlist-production-monitor
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main' && vars.MONITOR_ENABLED == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --prefix "$RUNNER_TEMP/monitor" --ignore-scripts --no-audit --no-fund playwright@1.56.1
+      - name: Probe production and verify backup before restoring
+        env:
+          NODE_PATH: ${{ runner.temp }}/monitor/node_modules
+          NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
+          SITE_ID: 7ff93556-19e0-4201-97f9-57cf8bccb486
+          GOOD_DEPLOY: ${{ vars.GOOD_DEPLOY }}
+          EXPECTED_DEPLOY: ${{ vars.EXPECTED_DEPLOY }}
+          ARM_ROLLBACK: ${{ github.event_name == 'schedule' && vars.ARM_ROLLBACK || 'no' }}
+        run: CHROME_PATH="$(which google-chrome)" node .github/monitor.cjs

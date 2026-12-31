@@ -1,6 +1,6 @@
 // Only shipped app files enter the cache. No task data, user URLs or external requests.
-const VERSION='zadlist-static-e68ea5db4e0ce52e';
-const files=["/","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-4af14861b97f2279.css","/assets/zadlist-af3d6c7d2cec90df.css","/assets/zadlist-c5bce4f608a6860d.js","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
+const VERSION='zadlist-static-8babb1dad5006d9b';
+const files=["/guides/day/index.html","/guides/study/index.html","/guides/errands/index.html","/guides/morning/index.html","/guides/start/index.html","/guides/exam/index.html","/guides/week/index.html","/guides/home/index.html","/guides/work/index.html","/guides/play/index.html","/","/stable/index.html","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-11a12cac5afae6d9.css","/assets/zadlist-28627359d1ce72d6.css","/assets/zadlist-3c4485a2a2cf71c7.js","/assets/zadlist-6f344af3337374d5.css","/assets/zadlist-94d9909eb31cdac0.js","/assets/zadlist-caacf55d33d27599.js","/assets/zadlist-cff9d7b7fc708b9e.js","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(VERSION);
  await cache.addAll(files.map(path=>new Request(path,{cache:'reload'})));
@@ -14,7 +14,7 @@ self.addEventListener('fetch',event=>{
  if(event.request.method!=='GET'||url.origin!==location.origin)return;
  let path=url.pathname;
  if(path==='/index.html')path='/';
- if(/^\/(guides|privacy|about)\/?$/.test(path))path=path.replace(/\/?$/,'/index.html');
+ if(path.startsWith("/guides/")&&path.endsWith("/"))path+="index.html"; if(/^\/(stable|guides|privacy|about)\/?$/.test(path))path=path.replace(/\/?$/,'/index.html');
  if(!files.includes(path))return;
  event.respondWith((async()=>{
   const cached=await caches.open(VERSION).then(cache=>cache.match(path)).catch(()=>null);
@@ -33,4 +33,7 @@ self.addEventListener('notificationclick',event=>{
   const app=pages.find(p=>['/','/index.html'].includes(new URL(p.url).pathname));
   return app?app.focus():self.clients.openWindow('/');
  })());
+});
+self.addEventListener('message',event=>{
+ if(event.data==='apply-update'&&event.source?.type==='window'&&new URL(event.source.url).origin===location.origin)event.waitUntil(self.skipWaiting());
 });
