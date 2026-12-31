@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="assets/zadlist-babb146ffc1c19e7.css">
+<link rel="stylesheet" href="assets/zadlist-4af14861b97f2279.css">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -37,6 +37,7 @@
 </head>
 <body>
 <canvas id="confetti"></canvas>
+<aside id="alarm-panel" role="status" hidden><small id="alarm-label"></small><strong id="alarm-title"></strong><div class="row"><button id="snooze">Snooze 10 min</button><button id="dismiss">Dismiss</button></div></aside>
 <div id="toast" role="status"></div>
 <div id="shell">
 <button id="veil" aria-label="Close navigation"></button>
@@ -46,7 +47,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.7</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.8</small></button></div>
 </aside>
 <main>
 <div id="notice" role="alert" hidden></div>
@@ -221,6 +222,7 @@
 </div>
 <div id="task-list"></div>
 <div id="pager"></div>
+<aside id="ad-consent" hidden><strong>Optional advertising</strong><p>Allow Adsterra banners? Adsterra and its partners may use cookies and receive your IP address and browser information. You can change this in Settings. <a href="/privacy/">Privacy</a></p><div class="row"><button id="allow">Allow ads</button><button id="decline">No thanks</button></div></aside>
 <footer id="sponsor" hidden><small id="ad-label">Advertisement · Preview</small><div id="ad-slot"><span>Demo banner · 320 × 50</span></div></footer>
 </main>
 </div>
@@ -235,8 +237,12 @@
 <div class="dialog-title"><h2 id="modal-title">New task</h2><button class="icon" data-close aria-label="Close task" data-i="close"></button></div>
 <label>Task title<input id="inp-title" placeholder="What do you want to get done?" required></label>
 <div class="cols"><label>Category<select id="inp-cat"></select></label><label>Priority<select id="inp-prio"><option>Low</option><option>Medium</option><option>High</option></select></label></div>
-<div class="cols date-fields"><label>Due date<input id="inp-date" type="date"></label><label>Repeat<select id="repeat"><option value="">Never</option><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option></select></label></div>
+<div class="cols date-fields"><label>Due date<input id="inp-date" type="date"></label><label>Repeat<select id="repeat"><option value="">Never</option><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option><option value="custom">Pick weekdays</option></select></label></div>
 <div class="row dates"><button id="date-now">Today</button><button id="date-next">Tomorrow</button><button id="date-none">No date</button></div>
+<fieldset id="weekdays" hidden><legend>Repeat after the first due date</legend><div id="weekday-row"></div></fieldset>
+<details id="alarm-options"><summary>Time &amp; reminder</summary>
+<div class="cols date-fields"><label>Due time<input type="time" id="alarm-time"></label><label>Remind me<select id="alarm-lead"><option value="">Off</option><option value="0">At due time</option><option value="10">10 min before</option><option value="30">30 min before</option><option value="60">1 hour before</option></select></label></div>
+<p class="fine">Local time. Keep ZadList open for alerts. Missed reminders appear when you return.</p></details>
 <label>Subtasks</label><div class="row"><input id="inp-sub" placeholder="Add a step" aria-label="Subtask"><button data-action="addSub" class="icon" data-i="plus" aria-label="Add step"></button></div>
 <div id="temp-subs"></div><p id="edit-error" role="alert"></p>
 <div class="dialog-actions"><button class="plain" data-close>Cancel</button><button data-action="saveTask" class="primary">Save task</button></div>
@@ -257,7 +263,11 @@
 <div class="dialog-title"><h2>Settings</h2><button class="icon" data-close aria-label="Close settings" data-i="close"></button></div>
 <p>Tasks are saved in this browser. Download a backup before switching devices or clearing site data.</p>
 <small id="offline-state" role="status">Checking offline access…</small>
-<button class="wide" id="motion-setting" aria-pressed="false">Reduce animations</button>
+<details id="personal"><summary>Personalize &amp; notifications</summary>
+<div class="cols"><label>Accent<select id="accent"><option value="">Theme</option><option value="ocean">Ocean</option><option value="iris">Iris</option><option value="rose">Rose</option></select></label><label>Task spacing<select id="density"><option value="">Comfortable</option><option value="compact">Compact</option></select></label></div>
+<button id="notify" class="wide"></button><p id="notify-info" class="fine"></p>
+<button class="wide" id="motion-setting" aria-pressed="false">Reduce animations</button></details>
+<button id="install-app" hidden class="primary wide">Install ZadList</button>
 <button class="primary wide" data-action="backup">Download backup</button>
 <button class="plain wide" data-action="restore">Restore backup</button>
 <input type="file" accept=".json,application/json" id="restore-file" hidden><p id="restore-msg" role="status"></p>
@@ -265,7 +275,7 @@
 <hr><button class="plain wide" data-action="resetXP">Reset level and XP</button>
 <button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
 <hr><button id="ad-choice" class="plain wide">Hide demo banner</button><p id="ad-info">This sample runs locally. No ad network is contacted.</p>
-<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.7</small></div>
+<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.8</small></div>
 </dialog>
 <dialog id="roadmap-overlay">
 <div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
@@ -443,5 +453,5 @@
 <p id="closet-help" class="fine"></p>
 </dialog>
 <noscript>Please enable JavaScript to use ZadList.</noscript>
-<script src="assets/zadlist-4061f5d42c052d08.js" defer></script>
+<script src="assets/zadlist-c5bce4f608a6860d.js" defer></script>
 </body></html>

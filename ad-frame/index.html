@@ -1,0 +1,27 @@
+<!doctype html><meta name="referrer" content="no-referrer"><title>Advertisement</title>
+<style>body{margin:0;overflow:hidden}iframe{border:none}</style>
+<body><script>
+if(parent!==window && location.origin==='https://zadlist.netlify.app') {
+ const units={
+  320:['de3a8d4942b6dba9be491a9b11acdf2b',50],
+  468:['15b7fb8241c0fa8da2922eb0240eed09',60],
+  728:['8a7ff5f4382ede552349cf7afaeca2f1',90]
+ };
+ parent.postMessage('ready','*');
+ addEventListener('message',function begin(e){
+  if(e.source!==parent||e.origin!==location.origin||!Object.hasOwn(units,e.data?.width)||units[e.data.width][1]!==e.data.height)return;
+  removeEventListener('message',begin);
+  window.atOptions={key:units[e.data.width][0],format:'iframe',height:e.data.height,width:e.data.width,params:{}};
+  const s=document.createElement('script');
+  s.setAttribute('data-cfasync','false');s.async=false;
+  s.src='https://bauval.org/22/'+atOptions.key;
+  s.onerror=()=>parent.postMessage('failed','*');
+  const observer=new MutationObserver(()=>{
+   const ad=document.querySelector('iframe');
+   if(ad){observer.disconnect();ad.addEventListener('load',()=>parent.postMessage('filled','*'))}
+  });
+  observer.observe(document.body,{childList:true,subtree:true});
+  document.body.append(s);
+ });
+}
+</script>
