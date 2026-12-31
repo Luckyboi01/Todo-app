@@ -1,6 +1,6 @@
 // Only shipped app files enter the cache. No task data, user URLs or external requests.
-const VERSION='zadlist-static-ec552088671d0940';
-const files=["/","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-28627359d1ce72d6.css","/assets/zadlist-af3d6c7d2cec90df.css","/assets/zadlist-cff9d7b7fc708b9e.js","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
+const VERSION='zadlist-static-1bccbbc34e139310';
+const files=["/guides/day/index.html","/guides/study/index.html","/guides/errands/index.html","/guides/morning/index.html","/guides/start/index.html","/guides/exam/index.html","/guides/week/index.html","/guides/home/index.html","/guides/work/index.html","/guides/play/index.html","/","/stable/index.html","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-28627359d1ce72d6.css","/assets/zadlist-a5b594293931ce18.css","/assets/zadlist-caacf55d33d27599.js","/assets/zadlist-cabb4a89b5d7c45e.css","/assets/zadlist-cff9d7b7fc708b9e.js","/assets/zadlist-f2e7f5412c14a7b1.js","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(VERSION);
  await cache.addAll(files.map(path=>new Request(path,{cache:'reload'})));
@@ -14,7 +14,7 @@ self.addEventListener('fetch',event=>{
  if(event.request.method!=='GET'||url.origin!==location.origin)return;
  let path=url.pathname;
  if(path==='/index.html')path='/';
- if(/^\/(guides|privacy|about)\/?$/.test(path))path=path.replace(/\/?$/,'/index.html');
+ if(path.startsWith("/guides/")&&path.endsWith("/"))path+="index.html"; if(/^\/(stable|guides|privacy|about)\/?$/.test(path))path=path.replace(/\/?$/,'/index.html');
  if(!files.includes(path))return;
  event.respondWith((async()=>{
   const cached=await caches.open(VERSION).then(cache=>cache.match(path)).catch(()=>null);
