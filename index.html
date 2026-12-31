@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="assets/zadlist-f26d075b9e06da67.css">
+<link rel="stylesheet" href="assets/zadlist-babb146ffc1c19e7.css">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -46,7 +46,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.6</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.7</small></button></div>
 </aside>
 <main>
 <div id="notice" role="alert" hidden></div>
@@ -127,6 +127,15 @@
 <path d="M163 180q-49-9-34 15 8 10 40 11l-8-9 7 1-11-10 7-1Z" fill="#fff7e4" stroke="none"/>
 <path d="M174 181l9 18 1-18m11-1 8 13 1-15" fill="#ce663a" stroke="none"/>
 </g>
+<g class="stride">
+<path class="brush" d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#home-fur)"/>
+<path d="M23 120Q18 94 28 95q10 1 10 22l-7-4-2 8Z" stroke="none"/>
+<g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
+<path d="M43 165Q29 123 77 122l85-3q46 34 6 57-80 24-125-11Z" fill="url(#home-fur)"/>
+<path fill="#bb5c39" stroke="none" d="M72 124l13 21 2-21 13 18 2-20Z"/>
+<path class="leg near" d="M44 150q-3 20 11 42-7 14 27 12 10-7-6-14l1-30" fill="url(#home-fur)"/>
+<path class="leg near" d="M145 158l7 38q0 11 29 7 8-7-7-13l-2-37" />
+</g>
 <g class="bob">
 <g class="look">
 <g class="ears">
@@ -184,6 +193,7 @@
 <rect x="101" y="144" width="16" height="19" rx="5" fill="#ff97a0"/>
 </g>
 </g>
+<g class="wash"><path d="M71 192Q45 159 65 117l24 8-5 57" fill="url(#home-fur)"/><use href="#home-paw" transform="translate(71 116) scale(.8)"/></g>
 <g class="wave face"><g class="w-left"><use href="#home-paw" x="62" y="157"/></g><g class="w-right"><use href="#home-paw" transform="translate(158 157) scale(-1 1)"/></g></g>
 <g class="paws face"><path d="M38 201q-4-19 16-19 21-1 19 20-12 9-35-1Zm40 2q-4-19 16-19 21-1 19 20-12 9-35-1Z"/><path d="M47 204v-5m11 6v-5m30 5v-5m11 5v-5" stroke-width="2" fill="none"/></g>
 </g>
@@ -247,6 +257,7 @@
 <div class="dialog-title"><h2>Settings</h2><button class="icon" data-close aria-label="Close settings" data-i="close"></button></div>
 <p>Tasks are saved in this browser. Download a backup before switching devices or clearing site data.</p>
 <small id="offline-state" role="status">Checking offline access…</small>
+<button class="wide" id="motion-setting" aria-pressed="false">Reduce animations</button>
 <button class="primary wide" data-action="backup">Download backup</button>
 <button class="plain wide" data-action="restore">Restore backup</button>
 <input type="file" accept=".json,application/json" id="restore-file" hidden><p id="restore-msg" role="status"></p>
@@ -254,7 +265,7 @@
 <hr><button class="plain wide" data-action="resetXP">Reset level and XP</button>
 <button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
 <hr><button id="ad-choice" class="plain wide">Hide demo banner</button><p id="ad-info">This sample runs locally. No ad network is contacted.</p>
-<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.6</small></div>
+<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.7</small></div>
 </dialog>
 <dialog id="roadmap-overlay">
 <div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
@@ -285,7 +296,7 @@
 </dialog>
 <dialog id="pet-overlay">
 <div class="dialog-title"><h2>Your companion</h2><button class="icon" data-close data-i="close" aria-label="Close companion"></button></div>
-<div class="pet-stage"><span id="mood-label" aria-live="polite"></span><button class="portrait" id="pat" aria-label="Pet your cat"><svg class="miso" viewBox="0 0 244 226" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<div class="pet-stage"><button id="play" aria-label="Play with your cat">▷ Play</button><span id="mood-label" aria-live="polite"></span><button class="portrait" id="pat" aria-label="Pet your cat"><svg class="miso" viewBox="0 0 244 226" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
 <linearGradient id="room-fur" x2=".25" y2="1"><stop stop-color="#ffdb84"/><stop offset=".42" stop-color="#ffb35a"/><stop offset="1" stop-color="#ed7f47"/></linearGradient>
 <linearGradient id="room-milk" x2=".2" y2="1"><stop stop-color="#fffdf3"/><stop offset=".76" stop-color="#fff6e4"/><stop offset="1" stop-color="#f4ccad"/></linearGradient>
@@ -347,6 +358,15 @@
 <path d="M163 180q-49-9-34 15 8 10 40 11l-8-9 7 1-11-10 7-1Z" fill="#fff7e4" stroke="none"/>
 <path d="M174 181l9 18 1-18m11-1 8 13 1-15" fill="#ce663a" stroke="none"/>
 </g>
+<g class="stride">
+<path class="brush" d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#room-fur)"/>
+<path d="M23 120Q18 94 28 95q10 1 10 22l-7-4-2 8Z" stroke="none"/>
+<g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
+<path d="M43 165Q29 123 77 122l85-3q46 34 6 57-80 24-125-11Z" fill="url(#room-fur)"/>
+<path fill="#bb5c39" stroke="none" d="M72 124l13 21 2-21 13 18 2-20Z"/>
+<path class="leg near" d="M44 150q-3 20 11 42-7 14 27 12 10-7-6-14l1-30" fill="url(#room-fur)"/>
+<path class="leg near" d="M145 158l7 38q0 11 29 7 8-7-7-13l-2-37" />
+</g>
 <g class="bob">
 <g class="look">
 <g class="ears">
@@ -404,6 +424,7 @@
 <rect x="101" y="144" width="16" height="19" rx="5" fill="#ff97a0"/>
 </g>
 </g>
+<g class="wash"><path d="M71 192Q45 159 65 117l24 8-5 57" fill="url(#room-fur)"/><use href="#room-paw" transform="translate(71 116) scale(.8)"/></g>
 <g class="wave face"><g class="w-left"><use href="#room-paw" x="62" y="157"/></g><g class="w-right"><use href="#room-paw" transform="translate(158 157) scale(-1 1)"/></g></g>
 <g class="paws face"><path d="M38 201q-4-19 16-19 21-1 19 20-12 9-35-1Zm40 2q-4-19 16-19 21-1 19 20-12 9-35-1Z"/><path d="M47 204v-5m11 6v-5m30 5v-5m11 5v-5" stroke-width="2" fill="none"/></g>
 </g>
@@ -422,5 +443,5 @@
 <p id="closet-help" class="fine"></p>
 </dialog>
 <noscript>Please enable JavaScript to use ZadList.</noscript>
-<script src="assets/zadlist-ff139175d763c2a5.js" defer></script>
+<script src="assets/zadlist-4061f5d42c052d08.js" defer></script>
 </body></html>
