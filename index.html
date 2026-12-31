@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="assets/zadlist-23d1c3d61bfcc660.css">
+<link rel="stylesheet" href="assets/zadlist-b9f1f848616d37a8.css">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -46,7 +46,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.4</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.5</small></button></div>
 </aside>
 <main>
 <div id="notice" role="alert" hidden></div>
@@ -203,6 +203,7 @@
 <button type="button" id="details" aria-label="Set category, due date and priority" class="icon" data-i="calendar"></button>
 <button class="primary" type="submit">Add task</button>
 </form>
+<button id="suggest-date" type="button" hidden></button>
 <div class="list-head">
 <h2 id="section"></h2><span id="count"></span>
 <label class="sort"><i data-i="sort"></i><span id="sort-label">Newest first</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">Newest first</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
@@ -223,7 +224,7 @@
 <div class="dialog-title"><h2 id="modal-title">New task</h2><button class="icon" data-close aria-label="Close task" data-i="close"></button></div>
 <label>Task title<input id="inp-title" placeholder="What do you want to get done?" required></label>
 <div class="cols"><label>Category<select id="inp-cat"></select></label><label>Priority<select id="inp-prio"><option>Low</option><option>Medium</option><option>High</option></select></label></div>
-<label>Due date<input id="inp-date" type="date"></label>
+<div class="cols date-fields"><label>Due date<input id="inp-date" type="date"></label><label>Repeat<select id="repeat"><option value="">Never</option><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option></select></label></div>
 <div class="row dates"><button id="date-now">Today</button><button id="date-next">Tomorrow</button><button id="date-none">No date</button></div>
 <label>Subtasks</label><div class="row"><input id="inp-sub" placeholder="Add a step" aria-label="Subtask"><button data-action="addSub" class="icon" data-i="plus" aria-label="Add step"></button></div>
 <div id="temp-subs"></div><p id="edit-error" role="alert"></p>
@@ -232,13 +233,14 @@
 <dialog id="settings-overlay">
 <div class="dialog-title"><h2>Settings</h2><button class="icon" data-close aria-label="Close settings" data-i="close"></button></div>
 <p>Tasks are saved in this browser. Download a backup before switching devices or clearing site data.</p>
+<small id="offline-state" role="status">Checking offline access…</small>
 <button class="primary wide" data-action="backup">Download backup</button>
 <button class="plain wide" data-action="restore">Restore backup</button>
 <input type="file" accept=".json,application/json" id="restore-file" hidden><p id="restore-msg" role="status"></p>
 <hr><button class="plain wide" data-action="resetXP">Reset level and XP</button>
 <button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
 <hr><button id="ad-choice" class="plain wide">Hide demo banner</button><p id="ad-info">This sample runs locally. No ad network is contacted.</p>
-<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.4</small></div>
+<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v2.5</small></div>
 </dialog>
 <dialog id="roadmap-overlay">
 <div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
@@ -405,5 +407,5 @@
 <p id="closet-help" class="fine"></p>
 </dialog>
 <noscript>Please enable JavaScript to use ZadList.</noscript>
-<script src="assets/zadlist-8b8f1277913b3e6d.js" defer></script>
+<script src="assets/zadlist-1a7afe611f9e478a.js" defer></script>
 </body></html>
