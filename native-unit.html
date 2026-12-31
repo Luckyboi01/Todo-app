@@ -1,29 +1,4 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Advertisement</title>
 <style>body{margin:0}iframe,img{max-width:100%}</style>
 <div id="container-a2e5e32586fae9909f2bfa2af554979e"></div>
-<script>
-const host='https://zadlist.netlify.app';
-if(parent!==window && /^[a-f0-9]{24}--zadlist\.netlify\.app$/.test(location.hostname)){
- const notify=data=>parent.postMessage(data,host);
- addEventListener('message',function start(e){
-  if(e.source!==parent||e.origin!==host||e.data!=='native-start')return;
-  removeEventListener('message',start);
-  const unit=document.querySelector('div');
-  let filled=false;
-  function measure(){
-   if(unit.querySelector('a,img,iframe')&&unit.offsetHeight>5){
-    filled=true;notify({height:Math.ceil(unit.getBoundingClientRect().height)});
-   }
-  }
-  new ResizeObserver(measure).observe(unit);
-  new MutationObserver(measure).observe(unit,{childList:true,subtree:true});
-  const tag=document.createElement('script');
-  tag.async=true;tag.dataset.cfasync='false';
-  tag.src='https://bauval.org/21/a2e5e32586fae9909f2bfa2af554979e';
-  tag.onerror=()=>notify('ad-failed');
-  document.body.append(tag);
-  setTimeout(()=>{if(!filled)notify('ad-failed')},12000);
- });
- notify('native-ready');
-}
-</script></html>
+<script>const host="https://zadlist.netlify.app";if(parent!==window&&/^[a-f0-9]{24}--zadlist\.netlify\.app$/.test(location.hostname)){const e=e=>parent.postMessage(e,host);addEventListener("message",function t(a){if(a.source!==parent||a.origin!==host||"native-start"!==a.data)return;removeEventListener("message",t);const s=document.querySelector("div");let n=!1;function i(){s.querySelector("a,img,iframe")&&s.offsetHeight>5&&(n=!0,e({height:Math.ceil(s.getBoundingClientRect().height)}))}new ResizeObserver(i).observe(s),new MutationObserver(i).observe(s,{childList:!0,subtree:!0});const o=document.createElement("script");o.async=!0,o.dataset.cfasync="false",o.src="https://bauval.org/21/a2e5e32586fae9909f2bfa2af554979e",o.onerror=()=>e("ad-failed"),document.body.append(o),setTimeout(()=>{n||e("ad-failed")},12e3)}),e("native-ready")}</script></html>

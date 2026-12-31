@@ -1,2 +1,5 @@
 /privacy-mode /region-in.txt 200 Country=in
 /privacy-mode /region-other.txt 200
+/.github/* /404.html 404!
+/src/* /404.html 404!
+/tests/* /404.html 404!
