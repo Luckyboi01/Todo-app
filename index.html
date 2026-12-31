@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="assets/zadlist-6f344af3337374d5.css">
+<link rel="stylesheet" href="assets/zadlist-f24465bc026a11fc.css">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -48,7 +48,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.1</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.2</small></button></div>
 </aside>
 <main>
 <div id="notice" role="alert" hidden></div>
@@ -130,9 +130,9 @@
 <path d="M174 181l9 18 1-18m11-1 8 13 1-15" fill="#ce663a" stroke="none"/>
 </g>
 <g class="stride">
-<path class="brush" d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#home-fur)"/>
+<g class="brush"><path d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#home-fur)"/>
 <path d="M23 120Q18 94 28 95q10 1 10 22l-7-4-2 8Z" stroke="none"/>
-<g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
+</g><g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
 <path d="M43 165Q29 123 77 122l85-3q46 34 6 57-80 24-125-11Z" fill="url(#home-fur)"/>
 <path fill="#bb5c39" stroke="none" d="M72 124l13 21 2-21 13 18 2-20Z"/>
 <path class="leg near" d="M44 150q-3 20 11 42-7 14 27 12 10-7-6-14l1-30" fill="url(#home-fur)"/>
@@ -202,7 +202,7 @@
 <g class="joy face"><path class="love" fill="#ff7084" stroke="white" stroke-width="2.7" d="M199 54c-42-27-10-45 0-25 10-20 42-2 0 25Z"/></g>
 <g class="excite-face face"><g class="shine"><use href="#home-spark" x="20" y="47"/><use href="#home-spark" x="206" y="71"/><use href="#home-spark" transform="translate(223 43) scale(.64)"/></g></g>
 <g class="zzz face" fill="none" stroke="#435e8c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M155 89h11l-11 11h11"/><path d="M168 69h15l-15 14h15"/><path d="M183 42h19l-19 19h19"/></g>
-</svg>
+<g class="dream" fill="none" stroke="#6975cb" stroke-width="4" stroke-linejoin="round"><path d="M132 76h10l-10 11h10m6-31h15l-15 15h15m7-40h19l-19 19h19"/></g></svg>
 <span class="cat-nameplate"><span id="cat-name">Miso</span><i data-i="right"></i></span></button>
 </section>
 <section id="progress-row" aria-label="Daily progress">
@@ -221,9 +221,10 @@
 <h2 id="section"></h2><span id="count"></span>
 <label class="sort"><i data-i="sort"></i><span id="sort-label">Newest first</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">Newest first</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
 </div>
+<section id="catchup" hidden aria-label="Reschedule overdue tasks"><div><strong id="batch-label"></strong><small>Repeating tasks and timed reminders stay unchanged.</small></div><button id="batch-now">Today</button><button id="batch-next">Tomorrow</button></section>
+<a id="update-note" hidden href="/update.html" target="_blank" rel="noopener">New version ready · Save edits and update →</a>
 <div id="task-list"></div>
 <div id="pager"></div>
-<aside id="ad-consent" hidden><strong>Optional advertising</strong><p>Allow Adsterra banners? Adsterra and its partners may use cookies and receive your IP address and browser information. You can change this in Settings. <a href="/privacy/">Privacy</a></p><div class="row"><button id="allow">Allow ads</button><button id="decline">No thanks</button></div></aside>
 <footer id="sponsor" hidden><small id="ad-label">Advertisement · Preview</small><div id="ad-slot"><span>Demo banner · 320 × 50</span></div></footer>
 </main>
 </div>
@@ -272,9 +273,10 @@
 </dialog>
 <dialog id="settings-overlay">
 <div class="dialog-title"><h2>Settings</h2><button class="icon" data-close aria-label="Close settings" data-i="close"></button></div>
-<p>Tasks are saved in this browser. Download a backup before switching devices or clearing site data.</p>
+<p>Your tasks stay in this browser. Back them up before switching devices or clearing site data.</p>
 <div class="offline-line"><small id="offline-state" role="status">Checking offline access…</small><button id="check-version">Check update</button></div>
 <details id="personal"><summary>Personalize &amp; notifications</summary>
+<div class="cols"><label>Colour theme<select id="palette"><option value="">Classic</option><option value="sakura">Sakura</option><option value="coast">Coastal blue</option><option value="honey">Honey</option></select></label><label>Cat background<select id="scenery"><option value="">Auto · local time</option><option value="day">Alpine</option><option value="sunset">Sunset</option><option value="night">Moonlight</option><option value="sea">Lighthouse Bay</option><option value="bloom">Cherry Grove</option></select></label></div>
 <div class="cols"><label>Accent<select id="accent"><option value="">Theme</option><option value="ocean">Ocean</option><option value="iris">Iris</option><option value="rose">Rose</option></select></label><label>Task spacing<select id="density"><option value="">Comfortable</option><option value="compact">Compact</option></select></label></div>
 <button id="notify" class="wide"></button><p id="notify-info" class="fine"></p>
 <button class="wide" id="motion-setting" aria-pressed="false">Reduce animations</button></details>
@@ -285,11 +287,17 @@
 <button class="plain wide" data-action="restore">Restore backup</button>
 <input type="file" accept=".json,application/json" id="restore-file" hidden><p id="restore-msg" role="status"></p>
 <button id="open-bin" class="wide">Recently deleted</button>
-<hr><button class="plain wide" data-action="resetXP">Reset level and XP</button>
+<section class="privacy-box" aria-label="Privacy settings">
+<h3>Privacy</h3>
+<button id="ad-choice" class="plain wide">Remove ads</button><p id="ad-info" role="status">This sample runs locally. No ad network is contacted.</p>
+<label hidden id="analytics-setting"><input disabled type="checkbox" id="metrics"> Share usage with Google Analytics (optional cookies).</label>
+</section>
+<section class="reset-box"><h3>Reset options</h3>
+<button class="plain wide" data-action="resetXP">Reset level and XP</button>
 <button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
-<hr><button id="ad-choice" class="plain wide">Hide demo banner</button><p id="ad-info">This sample runs locally. No ad network is contacted.</p>
-<label hidden style="font-size:14px"><input disabled type="checkbox" id="metrics"> Share usage with Google Analytics (optional cookies). See Privacy.</label>
-<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><small>v3.1</small></div>
+</section>
+<div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><a class="maker" href="https://www.instagram.com/blueheartsahil/" target="_blank" rel="noopener noreferrer" aria-label="Made by @blueheartsahil on Instagram, opens in a new tab"><span>Made by</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2"><rect x="4.5" y="4.5" width="15" height="15" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.7" cy="7.5" r="1.1" stroke="none" fill="white"/></svg>@blueheartsahil</a>
+<small>v3.2</small></div>
 </dialog>
 <dialog id="roadmap-overlay">
 <div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
@@ -383,9 +391,9 @@
 <path d="M174 181l9 18 1-18m11-1 8 13 1-15" fill="#ce663a" stroke="none"/>
 </g>
 <g class="stride">
-<path class="brush" d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#room-fur)"/>
+<g class="brush"><path d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#room-fur)"/>
 <path d="M23 120Q18 94 28 95q10 1 10 22l-7-4-2 8Z" stroke="none"/>
-<g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
+</g><g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
 <path d="M43 165Q29 123 77 122l85-3q46 34 6 57-80 24-125-11Z" fill="url(#room-fur)"/>
 <path fill="#bb5c39" stroke="none" d="M72 124l13 21 2-21 13 18 2-20Z"/>
 <path class="leg near" d="M44 150q-3 20 11 42-7 14 27 12 10-7-6-14l1-30" fill="url(#room-fur)"/>
@@ -455,7 +463,7 @@
 <g class="joy face"><path class="love" fill="#ff7084" stroke="white" stroke-width="2.7" d="M199 54c-42-27-10-45 0-25 10-20 42-2 0 25Z"/></g>
 <g class="excite-face face"><g class="shine"><use href="#room-spark" x="20" y="47"/><use href="#room-spark" x="206" y="71"/><use href="#room-spark" transform="translate(223 43) scale(.64)"/></g></g>
 <g class="zzz face" fill="none" stroke="#435e8c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M155 89h11l-11 11h11"/><path d="M168 69h15l-15 14h15"/><path d="M183 42h19l-19 19h19"/></g>
-</svg>
+<g class="dream" fill="none" stroke="#6975cb" stroke-width="4" stroke-linejoin="round"><path d="M132 76h10l-10 11h10m6-31h15l-15 15h15m7-40h19l-19 19h19"/></g></svg>
 </button></div>
 <div class="pet-title"><strong id="pet-name"></strong><button class="icon" id="rename" data-i="edit" aria-label="Rename cat"></button></div>
 <form id="rename-form" hidden><input id="name-input" maxlength="18" aria-label="New name" required><button class="plain">Save</button><button class="icon" type="button" id="cancel-name" aria-label="Cancel rename" data-i="close"></button></form>
@@ -468,6 +476,6 @@
 </dialog>
 <noscript>Please enable JavaScript to use ZadList.</noscript>
 <p id="rescue" style="text-align:center"><a href="/stable/">Trouble loading? Open the previous version</a></p>
-<script src="assets/zadlist-caacf55d33d27599.js" defer></script>
-<script id="app-bundle" src="assets/zadlist-94d9909eb31cdac0.js" defer></script>
+<script src="assets/zadlist-8bfabb00b9b43d94.js" defer></script>
+<script id="app-bundle" src="assets/zadlist-301f018798be8012.js" defer></script>
 </body></html>
