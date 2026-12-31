@@ -20,9 +20,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#0B6E6E">
+<meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="assets/zadlist-db677d4f6ec41c56.css">
+<link rel="stylesheet" href="assets/zadlist-9a51270bd1518a97.css">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -38,105 +38,83 @@
 <body>
 <canvas id="confetti"></canvas>
 <div id="toast" role="status"></div>
-<div class="container">
+<div id="shell">
+<button id="veil" aria-label="Close navigation"></button>
+<aside id="side" aria-label="Navigation">
+<div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#147855"/><path d="M9 10h17L10 26h16" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="18.5" r="2.6" fill="#d0f587"/></svg>ZadList<button class="icon mobile" id="close-side" aria-label="Close menu" data-i="close"></button></div>
+<button class="primary" data-action="openModal"><i data-i="plus"></i>New task<kbd>N</kbd></button>
+<nav id="views"></nav>
+<div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
+<div id="categories"></div>
+<div class="foot"><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v2.0</small></button></div>
+</aside>
+<main>
 <div id="notice" role="alert" hidden></div>
-<div class="wordmark">Zad<span>List</span></div>
 <header>
-<div class="greeting-area">
-<h1 id="greeting">Hello</h1>
-<span class="date" id="date-display">Date</span>
-</div>
-<div class="header-controls">
-<button class="icon-btn" data-action="cycleTheme" id="theme-btn" aria-label="Toggle Theme"></button>
-<button class="icon-btn" data-action="toggleSound" id="sound-btn" aria-label="Toggle Sound"></button>
-<button class="icon-btn" data-action="openSettings" aria-label="Settings">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-</button>
-</div>
+<button id="menu" class="icon mobile" aria-label="Open menu" data-i="menu"></button>
+<div class="headings"><h1 id="heading">My tasks</h1><div id="today"></div></div>
+<label class="search"><i data-i="search"></i><input type="search" id="search" placeholder="Search tasks" aria-label="Search tasks and subtasks"><kbd>/</kbd></label>
+<button class="icon" id="theme-btn" data-action="cycleTheme" aria-label="Change theme"></button>
+<button class="icon" data-action="toggleSound" id="sound-btn" aria-label="Toggle sound"></button>
 </header>
-<div class="hud-grid">
-<div class="hud-card prog-wrap">
-<div class="prog-circle">
-<svg viewBox="0 0 60 60"><circle class="bg-c" cx="30" cy="30" r="26"></circle><circle class="fg-c" id="prog-ring" cx="30" cy="30" r="26" stroke-dasharray="163" stroke-dashoffset="163"></circle></svg>
+<div id="tabs" class="mobile"></div>
+<section class="hero" aria-label="Level progress">
+<div class="journey">
+<div class="level"><span class="medal" data-i="star"></span><b id="level"></b></div>
+<div class="meter"><span id="xp-bar"></span></div>
+<div id="xp"></div>
+<button id="rewards" data-action="openLevelRoadmap">View rewards<i data-i="right"></i></button>
 </div>
-<div><h2 style="margin:0; font-size:1.4rem;" id="tasks-rem">0</h2><p style="margin:0; font-size:0.75rem; color:var(--text-sec);">Pending</p></div>
+</section>
+<form id="quick" autocomplete="off">
+<i data-i="plus"></i><input id="quick-title" aria-label="Quick task title" placeholder="Add a task…">
+<button type="button" id="details" aria-label="Set category, due date and priority" class="icon" data-i="calendar"></button>
+<button class="primary" type="submit">Add task</button>
+</form>
+<div class="list-head">
+<h2 id="section"></h2><span id="count"></span>
+<label class="sort"><i data-i="sort"></i><span id="sort-label">Newest first</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">Newest first</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
 </div>
-<div class="hud-card">
-<div class="xp-head">
-<button class="badge" id="lvl-badge" data-action="openLevelRoadmap">LVL 1</button>
-<span style="color:var(--text-sec)"><span id="xp-val" style="color:var(--xp-color)">0</span> XP</span>
-</div>
-<div class="milestone-hint" id="milestone-hint">🎯 Next: Level 2 (100 XP)</div>
-<div class="xp-track"><div class="xp-fill" id="xp-bar"></div></div>
-</div>
-</div>
-<div class="cat-scroll" id="cat-filters"></div>
-<div class="task-list" id="task-list"></div>
+<div id="task-list"></div>
 <div id="pager"></div>
-<footer>© 2026 ZadList · v1.1</footer>
-<div class="scroll-spacer"></div>
+</main>
 </div>
-<button class="fab" aria-label="Add task" data-action="openModal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button>
-<div role="dialog" aria-modal="true" class="modal-bg" id="modal-overlay">
-<div class="modal">
-<h2 style="margin-top:0;" id="modal-title">New Mission</h2>
-<input type="hidden" id="edit-id">
-<div class="inp-wrap"><label class="lbl" for="inp-title">Title</label><input type="text" class="inp" id="inp-title" required placeholder="Task Title"></div>
-<div style="display:grid; grid-template-columns:1fr 1fr; gap:15px;" class="inp-wrap">
-<div><label class="lbl" for="inp-cat">Category</label><select class="inp" id="inp-cat"></select></div>
-<div><label class="lbl" for="inp-prio">Priority</label><select class="inp" id="inp-prio"><option value="Low">Low</option><option value="Medium" selected>Medium</option><option value="High">High</option></select></div>
-</div>
-<div class="inp-wrap"><label class="lbl" for="inp-date">Due Date</label><input type="date" class="inp" id="inp-date"></div>
-<div class="inp-wrap">
-<label class="lbl" for="inp-sub">Sub-tasks</label>
-<div style="display:flex; gap:10px; margin-bottom:10px;"><input type="text" class="inp" id="inp-sub" placeholder="Add step..."><button style="width:50px; border-radius:12px; border:none; background:var(--accent); color:white; cursor:pointer; height:48px;" aria-label="Add step" data-action="addSub">+</button></div>
-<div id="temp-subs"></div>
-</div>
-<p role="alert" id="edit-error"></p><div class="modal-btns"><button class="btn" style="background:transparent; color:var(--text-sec);" data-action="closeModal">Cancel</button><button class="btn btn-save" data-action="saveTask">Save</button></div>
-</div>
-</div>
-<div role="dialog" aria-modal="true" class="modal-bg" id="roadmap-overlay">
-<div class="modal">
-<h2 style="margin-top:0;">🏆 Level Roadmap</h2>
-<p style="color:var(--text-sec); font-size:0.85rem; margin-bottom:15px;">Complete tasks to unlock themes and titles!</p>
-<div class="level-roadmap" id="level-roadmap"></div>
-<div class="modal-btns" style="justify-content:center; margin-top:20px;">
-<button class="btn btn-save" data-action="closeLevelRoadmap">Got it!</button>
-</div>
-</div>
-</div>
-<div role="dialog" aria-modal="true" class="modal-bg" id="reward-overlay">
-<div class="modal reward-modal">
-<div class="reward-icon">🎉</div>
-<h2 style="font-size:1.8rem; margin:0 0 10px 0;">LEVEL UP!</h2>
-<p style="color:var(--text-sec);">You reached Level <span id="reward-lvl" style="color:var(--accent); font-weight:bold;"></span></p>
-<div class="quote-box" id="reward-quote">"Quote goes here"</div>
-<div id="reward-unlock" style="background:var(--xp-color); color:white; padding:10px; border-radius:8px; margin-top:10px; font-weight:bold; display:none;"></div>
-<div class="modal-btns" style="justify-content:center; margin-top:20px;">
-<button class="btn btn-save" data-action="closeReward">Awesome!</button>
-</div>
-</div>
-</div>
-<div role="dialog" aria-modal="true" class="modal-bg" id="settings-overlay">
-<div class="modal" style="max-width: 350px;">
-<h2>Settings</h2>
-<p class="help">Tasks stay in this browser. Save a backup before clearing site data or switching devices.</p>
-<button class="btn btn-save full" data-action="backup">Download backup</button>
-<button class="btn full" data-action="restore">Restore backup</button>
-<input type="file" accept=".json,application/json" id="restore-file" hidden>
-<p id="restore-msg" role="status"></p>
-<button class="btn" data-action="resetXP" style="width:100%; background:var(--card-bg); border:1px solid var(--glass-border); color:var(--text-main); margin-bottom:15px;">🔄 Reset Progress</button>
-<button class="btn" data-action="hardReset" style="width:100%; background:rgba(255,0,0,0.1); color:var(--danger); border:1px solid var(--danger);">⚠️ Wipe Data</button>
-<div style="margin-top: 25px; border-top: 1px solid var(--glass-border); padding-top: 20px; text-align: center;">
-<p style="font-size: 0.75rem; color: var(--text-sec); margin-bottom: 8px; line-height: 1.4;">
-<strong>Privacy Policy:</strong><br>
-This app uses your device's local storage to save tasks. We do not collect, store, or share any personal data on external servers.
-</p>
-</div>
-<div class="modal-btns"><button class="btn" style="background:transparent;" data-action="closeSettings">Close</button></div>
-</div>
-</div>
-<noscript>Enable JavaScript to use your local task list.</noscript>
-<script src="assets/zadlist-82f7d201d1bb085d.js" defer></script>
-</body>
-</html>
+<dialog id="modal-overlay">
+<div class="dialog-title"><h2 id="modal-title">New task</h2><button class="icon" data-close aria-label="Close task" data-i="close"></button></div>
+<label>Task title<input id="inp-title" placeholder="What do you want to get done?" required></label>
+<div class="cols"><label>Category<select id="inp-cat"></select></label><label>Priority<select id="inp-prio"><option>Low</option><option>Medium</option><option>High</option></select></label></div>
+<label>Due date<input id="inp-date" type="date"></label>
+<div class="row dates"><button id="date-now">Today</button><button id="date-next">Tomorrow</button><button id="date-none">No date</button></div>
+<label>Subtasks</label><div class="row"><input id="inp-sub" placeholder="Add a step" aria-label="Subtask"><button data-action="addSub" class="icon" data-i="plus" aria-label="Add step"></button></div>
+<div id="temp-subs"></div><p id="edit-error" role="alert"></p>
+<div class="dialog-actions"><button class="plain" data-close>Cancel</button><button data-action="saveTask" class="primary">Save task</button></div>
+</dialog>
+<dialog id="settings-overlay">
+<div class="dialog-title"><h2>Settings</h2><button class="icon" data-close aria-label="Close settings" data-i="close"></button></div>
+<p>Tasks are saved in this browser. Download a backup before switching devices or clearing site data.</p>
+<button class="primary wide" data-action="backup">Download backup</button>
+<button class="plain wide" data-action="restore">Restore backup</button>
+<input type="file" accept=".json,application/json" id="restore-file" hidden><p id="restore-msg" role="status"></p>
+<hr><button class="plain wide" data-action="resetXP">Reset progress</button>
+<button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
+<small>ZadList v2.0</small>
+</dialog>
+<dialog id="roadmap-overlay">
+<div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
+<p>Earn 5 XP for adding a task, 5 XP for each completed step and 20 XP for completing a task.</p>
+<div id="roadmap"></div>
+</dialog>
+<dialog id="reward-overlay">
+<span class="medal" data-i="star"></span>
+<h2 id="reward-lvl"></h2><p id="reward-unlock"></p><button data-close class="primary wide">Continue</button>
+</dialog>
+<dialog id="category-overlay">
+<form id="category-form">
+<div class="dialog-title"><h2>New category</h2><button data-close type="button" class="icon" aria-label="Close category" data-i="close"></button></div>
+<label>Name<input required id="category-name" maxlength="60" placeholder="e.g. Study"></label><p id="category-msg" role="alert"></p>
+<div class="dialog-actions"><button class="primary">Add category</button></div>
+</form>
+</dialog>
+<noscript>Please enable JavaScript to use ZadList.</noscript>
+<script src="assets/zadlist-fb57e8b568ca5b18.js" defer></script>
+</body></html>
