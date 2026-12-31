@@ -7,4 +7,7 @@
 <priority>1.0</priority>
 </url>
 
+<url><loc>https://zadlist.netlify.app/guides/</loc></url>
+<url><loc>https://zadlist.netlify.app/about/</loc></url>
+<url><loc>https://zadlist.netlify.app/privacy/</loc></url>
 </urlset>
