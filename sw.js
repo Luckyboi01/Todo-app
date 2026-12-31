@@ -1,6 +1,6 @@
 // Only shipped app files enter the cache. No task data, user URLs or external requests.
-const VERSION='zadlist-static-e68ea5db4e0ce52e';
-const files=["/","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-4af14861b97f2279.css","/assets/zadlist-af3d6c7d2cec90df.css","/assets/zadlist-c5bce4f608a6860d.js","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
+const VERSION='zadlist-static-ec552088671d0940';
+const files=["/","/guides/index.html","/about/index.html","/privacy/index.html","/assets/zadlist-28627359d1ce72d6.css","/assets/zadlist-af3d6c7d2cec90df.css","/assets/zadlist-cff9d7b7fc708b9e.js","/alpine.svg","/android-chrome-192x192.png","/android-chrome-512x512.png","/apple-touch-icon.png","/dm-sans.woff2","/favicon-16x16.png","/favicon-32x32.png","/favicon.ico","/favicon.png","/moon.svg","/site.webmanifest","/sunset.svg"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(VERSION);
  await cache.addAll(files.map(path=>new Request(path,{cache:'reload'})));
@@ -33,4 +33,7 @@ self.addEventListener('notificationclick',event=>{
   const app=pages.find(p=>['/','/index.html'].includes(new URL(p.url).pathname));
   return app?app.focus():self.clients.openWindow('/');
  })());
+});
+self.addEventListener('message',event=>{
+ if(event.data==='apply-update'&&event.source?.type==='window'&&new URL(event.source.url).origin===location.origin)event.waitUntil(self.skipWaiting());
 });
