@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="200" viewBox="0 0 780 200">
+<style>
+  @keyframes bend{from{transform:skewX(1.5deg)}to{transform:skewX(-3deg)}}
+  @keyframes water{0%{opacity:.1;transform:translateX(-17px)}50%{opacity:.92}100%{opacity:.05;transform:translateX(18px)}}
+  #tree path,#b circle{transform-box:fill-box;transform-origin:50% 100%;animation:bend 2.9s ease-in-out infinite alternate}
+  #b circle:nth-child(even){animation-delay:-1.4s}
+  @keyframes cloudTravel{from{transform:translateX(-80px)}to{transform:translateX(90px)}}
+  g[opacity=".76"] path{animation:cloudTravel 32s ease-in-out infinite alternate}
+  .flow{animation:water 3.2s linear infinite}.current{animation:water 2.2s linear -1s infinite}
+  </style><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#8fd2ef"/><stop offset="1" stop-color="#fff6cf"/></linearGradient><linearGradient id="f"><stop stop-color="#d6f4fa"/><stop offset=".62" stop-color="#d6f4fa" stop-opacity="0"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0H780V135H0Z"/><circle cx="514" cy="76" r="33" fill="#fff8c8"/>
+<path d="M0 118H780V200H0Z" fill="#64c6d0"/><path fill="#3e9db0" d="M0 165Q350 136 500 175T780 160V200H0Z"/>
+<path class="flow" stroke="#fff3c3" stroke-width="3" stroke-linecap="round" d="M480 124h67m-53 7h32m-58 9h46m-8 9h30m-99 11h46m-72-28h25m100 36h35"/>
+<path fill="#276877" d="M365 200l39-25 36-6 56 31M643 200l38-40 61-12 38-38v90"/>
+<g transform="translate(432 55)"><path fill="#fff9ec" d="M-10 40h20l9 82h-38"/><path fill="#db5c44" d="M-11 53h22l2 17h-26m-2 17h30l2 16h-34M-19 20L0 3l19 17"/><path fill="#ffe19b" stroke="#345970" stroke-width="5" d="M-11 21h22v18h-22z"/><path stroke="#345970" stroke-width="5" d="M-18 41h36"/></g>
+<path fill="url(#f)" d="M0 0H780V200H0Z"/></svg>

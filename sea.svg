@@ -5,4 +5,4 @@
 <path stroke="#fff3c3" stroke-width="3" stroke-linecap="round" d="M480 124h67m-53 7h32m-58 9h46m-8 9h30m-99 11h46m-72-28h25m100 36h35"/>
 <path fill="#276877" d="M365 200l39-25 36-6 56 31M643 200l38-40 61-12 38-38v90"/>
 <g transform="translate(432 55)"><path fill="#fff9ec" d="M-10 40h20l9 82h-38"/><path fill="#db5c44" d="M-11 53h22l2 17h-26m-2 17h30l2 16h-34M-19 20L0 3l19 17"/><path fill="#ffe19b" stroke="#345970" stroke-width="5" d="M-11 21h22v18h-22z"/><path stroke="#345970" stroke-width="5" d="M-18 41h36"/></g>
-<path d="M540 30q8-1 12 6 4-9 13-10m10 20q6 0 9 5 3-6 9-8" stroke="#37728b" fill="none" stroke-width="3"/><path fill="url(#f)" d="M0 0H780V200H0Z"/></svg>
+<path fill="url(#f)" d="M0 0H780V200H0Z"/></svg>
