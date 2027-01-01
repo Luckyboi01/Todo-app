@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="200" viewBox="0 0 780 200"><style>
+  @keyframes bend{from{transform:skewX(1.5deg)}to{transform:skewX(-3deg)}}
+  @keyframes water{0%{opacity:.1;transform:translateX(-17px)}50%{opacity:.92}100%{opacity:.05;transform:translateX(18px)}}
+  #tree path,#b circle{transform-box:fill-box;transform-origin:50% 100%;animation:bend 2.9s ease-in-out infinite alternate}
+  #b circle:nth-child(even){animation-delay:-1.4s}
+  @keyframes cloudTravel{from{transform:translateX(-80px)}to{transform:translateX(90px)}}
+  g[opacity=".76"] path{animation:cloudTravel 32s ease-in-out infinite alternate}
+  .flow{animation:water 3.2s linear infinite}.current{animation:water 2.2s linear -1s infinite}
+  </style><defs>
+<linearGradient id="f"><stop stop-color="#ffe6ee"/><stop offset=".65" stop-color="#ffe6ee" stop-opacity="0"/></linearGradient>
+<g id="b"><circle r="30" fill="#eb82ac"/><circle cx="23" cy="-7" r="22" fill="#ffafca"/><circle cx="-22" cy="-15" r="25" fill="#ffa9ca"/><circle cy="-26" r="24" fill="#ffcfdf"/><path stroke="#fff1ea" stroke-width="5" stroke-linecap="round" d="M5 4l3 3m-14-8-5 3m-17-17 3 1m33-34 3 3m12 31 3-2"/></g></defs>
+<path fill="#ffe6ee" d="M0 0H780V200H0Z"/><circle fill="#fff9dd" cx="527" cy="65" r="36"/><path fill="#c6a5cf" d="M200 170L520 92l80 44 130-69 50 89v44H200"/>
+<path fill="#917ca9" d="M0 138q300 50 500 3t280 0v59H0"/><path fill="#634c72" d="M0 190Q410 143 550 179t230-22v43H0"/>
+<path d="M447 186q18-60-13-119m20 61 40-66m-41 58-49-35m324 99q-9-57 36-118m-25 59-52-54" stroke="#814361" fill="none" stroke-width="10"/>
+<use href="#b" x="414" y="74"/><use href="#b" x="481" y="66"/><use href="#b" x="440" y="43"/><use href="#b" x="464" y="85"/><use href="#b" x="695" y="57"/><use href="#b" x="746" y="83"/><use href="#b" x="766" y="32"/><use href="#b" x="724" y="26"/>
+<path stroke="#ffc3d8" stroke-linecap="round" stroke-width="5" d="M504 115l6-3m43 21 4 3m-76 30 6-1m-54-34-4 4m-34 14-3-2m300-39 3 3m47 42-6 3m-200 33-5 2"/><path fill="url(#f)" d="M0 0H780V200H0Z"/></svg>
