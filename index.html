@@ -23,8 +23,8 @@
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/zadlist-5945c28e8ed50dad.css">
-<link rel="preload" as="script" href="assets/zadlist-fff99719591637ff.js">
+<link rel="stylesheet" href="assets/zadlist-47de9bc9833f259f.css">
+<link rel="preload" as="script" href="assets/zadlist-580ce98732bf164d.js">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -45,13 +45,13 @@
 <div id="shell">
 <button id="veil" aria-label="Close navigation"></button>
 <aside id="side" aria-label="Navigation">
-<div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#147855"/><path d="M9 10h17L10 26h16" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="18.5" r="2.6" fill="#d0f587"/></svg>ZadList<button class="icon mobile" id="close-side" aria-label="Close menu" data-i="close"></button></div>
+<div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#147855"/><path d="M9 10h17L10 26h16" fill="none" stroke="white" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="18.5" r="2.6" fill="#d0f587"/></svg>ZadList<button class="icon mobile" id="close-side" aria-label="Close menu" data-i="close"></button></div>
 <button class="primary" data-action="openModal"><i data-i="plus"></i>New task<kbd>N</kbd></button>
 <button class="trail" data-action="openLevelRoadmap"><span id="trail-title"></span><span id="trail-copy"></span><span class="trail-track"><i id="trail-progress"></i></span></button>
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.8</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.9</small></button></div>
 </aside>
 <main><button id="fold" aria-label="Toggle sidebar" data-i="menu"></button>
 <div id="notice" role="alert" hidden></div>
@@ -203,6 +203,7 @@
 <button id="streak-open"><span class="emblem fire" data-i="fire"></span><span><small>Streak</small><strong id="streak"></strong></span></button>
 <button id="mission-open"><span class="emblem goal" data-i="goal"></span><span><small>Daily missions</small><strong id="missions"></strong></span></button>
 <button id="pet-open"><span class="emblem fish" data-i="fish"></span><span><small>Treats</small><strong id="treats"></strong></span></button>
+<button id="insights-open"><span class="emblem bars39"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-7m7 7V5m7 14V9" stroke-width="3" stroke-linecap="round" stroke="currentColor"/></svg></span><strong>Insights</strong></button>
 </section>
 <form id="quick" autocomplete="off">
 <i data-i="plus"></i><input id="quick-title" aria-label="Quick task title" placeholder="Add a task…">
@@ -270,7 +271,7 @@
 <p>Your tasks stay in this browser. Back them up before switching devices or clearing site data.</p>
 <div class="offline-line"><small id="offline-state" role="status">Checking offline access…</small><button id="check-version">Check update</button></div>
 <details id="personal"><summary>Personalize &amp; notifications</summary>
-<div class="cols"><label>Colour theme<select id="palette"><option value="">Classic</option><option value="sakura">Sakura</option><option value="coast">Coastal blue</option><option value="honey">Honey</option><option value="glass">Liquid Glass</option></select></label><label>Cat background<select id="scenery"><option value="">Auto · local time</option><option value="day">Alpine</option><option value="sunset">Sunset</option><option value="night">Moonlight</option><option value="sea">Lighthouse Bay</option><option value="rain">Rainy Window · Lv 6</option><option value="field">Sunflower Field · Lv 8</option><option value="bloom">Cherry Grove</option><option value="lantern">Lantern Cove</option><option value="aurora">Aurora Lake · Lv 11</option></select></label></div><button class="plain wide" data-action="openLevelRoadmap">Preview worlds</button>
+<div class="cols"><label>Colour theme<select id="palette"><option value="">Classic</option><option value="sakura">Sakura</option><option value="coast">Coastal blue</option><option value="honey">Honey</option><option value="glass">Liquid Glass</option></select></label><label>Miso’s world<select id="scenery"><option value="alpine">Alpine · Auto day &amp; night</option><option value="beach">Tropical Beach</option><option value="island">Floating Island</option><option value="lantern">Lantern Cove</option><option value="garden">Japanese Garden · Lv 6</option><option value="field">Sunflower Field · Lv 8</option><option value="aurora">Aurora Night · Lv 11</option></select></label></div><button class="plain wide" data-action="openLevelRoadmap">Preview worlds</button>
 <div class="cols"><label>Accent<select id="accent"><option value="">Theme</option><option value="ocean">Ocean</option><option value="iris">Iris</option><option value="rose">Rose</option></select></label><label>Task spacing<select id="density"><option value="">Comfortable</option><option value="compact">Compact</option></select></label></div>
 <button id="notify" class="wide"></button><p id="notify-info" class="fine"></p>
 <div class="cols"><label>Effects quality<select id="quality"><option value="auto">Auto</option><option value="high">High</option><option value="low">Low</option></select></label><label><input type="checkbox" id="buzz"> Vibrate on completion</label></div>
@@ -292,7 +293,15 @@
 <button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
 </section>
 <div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><a href="/contact/">Contact</a><a href="/terms/">Terms</a><a class="maker" href="https://www.instagram.com/blueheartsahil/" target="_blank" rel="noopener noreferrer" aria-label="Made by @blueheartsahil on Instagram, opens in a new tab"><span>Made by</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2"><rect x="4.5" y="4.5" width="15" height="15" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.7" cy="7.5" r="1.1" stroke="none" fill="white"/></svg>@blueheartsahil</a>
-<small>v3.8</small></div>
+<small>v3.9</small></div>
+</dialog>
+<dialog id="insights-overlay">
+<div class="dialog-title"><h2>Productivity</h2><button class="icon" data-close data-i="close" aria-label="Close insights"></button></div>
+<div class="switch37" id="range39" role="group" aria-label="Time range"><button>Last 7 days</button><button>Last 30 days</button></div>
+<div id="stats39"><div><b id="done39"></b>Tasks done</div><div><b id="steps39"></b>Steps done</div><div><b id="active39"></b>Active days</div></div>
+<section id="plot39"><strong>Completed tasks</strong><p id="delta39"></p><div id="bars39" role="group" aria-label="Task activity"></div><div id="detail39" aria-live="polite"></div></section>
+<p id="tip39"></p><button class="primary wide" id="next39"></button>
+<small class="note39">Based on activity saved in this browser. Days without records count as zero.</small>
 </dialog>
 <dialog id="roadmap-overlay">
 <div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
@@ -472,5 +481,5 @@
 <noscript>Please enable JavaScript to use ZadList.</noscript>
 <p id="rescue" style="text-align:center"><a href="/stable/">Trouble loading? Open the previous version</a></p>
 <script src="assets/zadlist-8bfabb00b9b43d94.js" defer></script>
-<script id="app-bundle" src="assets/zadlist-fff99719591637ff.js" defer></script>
+<script id="app-bundle" src="assets/zadlist-580ce98732bf164d.js" defer></script>
 </body></html>
