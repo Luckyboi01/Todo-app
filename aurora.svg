@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 200" width="780" height="200">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1240"/><stop offset=".58" stop-color="#36569b"/><stop offset="1" stop-color="#e2a1ea"/></linearGradient>
+<linearGradient id="lights" x2=".1" y2="1"><stop stop-color="#89f5fa" stop-opacity="0"/><stop offset=".68" stop-color="#61fbcf" stop-opacity=".22"/><stop offset="1" stop-color="#6dffcc"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#9bc7eb"/><stop offset="1" stop-color="#203670"/></linearGradient>
+<g id="pine"><path fill="#182954" d="M0 0l-9 24 4-2-9 19 7-4-11 21 36-1L7 37l8 3-10-19 5 3Z"/><path fill="#a8dcf3" d="M0 0l-8 21 8-7 7 4zm-6 24-7 15 13-9 11 4-6-9-6 2zm-3 17-8 15L0 45l12 4-5-9-7 3Z"/></g>
+<pattern id="stars" width="115" height="56" patternUnits="userSpaceOnUse"><path stroke="#fff" stroke-linecap="round" d="M6 35h1m28-27h.5m48 33h1m19-28h.4M58 22v4m-2-2h4"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0H780V140H0Z"/><path fill="url(#stars)" d="M0 0H780V104H0Z"/>
+<path fill="url(#lights)" d="M180-30H795L780 19C665 122 642 6 521 66S336 8 180 65Z"/>
+<path fill="url(#lights)" opacity=".7" d="M280-40H760Q691 62 600 28T411 62Z"/>
+<path fill="#fff3cc" d="M532 19a17 17 0 1 0 20 24q-23 7-20-24"/>
+<path fill="#685f9c" d="M0 65L340 95 415 53 510 117 577 68 645 104 702 57 780 105V140H0Z"/>
+<path fill="#dbedff" d="M382 72l33-19 45 31-34-10-12 7-7-14zm158 23 37-27 39 21-29-6-4 6-11-9zm127-9 35-29 43 27-37-9-8 7-4-12Z"/>
+<path fill="#33447f" d="M0 80L475 112 501 95 562 124 655 96 700 101 780 73V145H0Z"/>
+<path fill="url(#lake)" d="M0 125H780V200H0Z"/>
+<path stroke="#aeffeb" fill="none" d="M481 130h80m33 0h89m-66 5h33m-9 4h46m-178-3h52m-45 4h25m-36 5h41m-27 6h20m66 1h70m-40-6h20"/>
+<path fill="#6784be" d="M0 105Q480 113 530 158Q637 177 780 116V200H0Z"/>
+<use href="#pine" transform="translate(466 67)"/><use href="#pine" transform="translate(490 92) scale(.7)"/><use href="#pine" transform="translate(747 46) scale(1.7)"/><use href="#pine" transform="translate(714 83)"/><use href="#pine" transform="translate(770 83) scale(1.2)"/>
+<path fill="#c3e5fa" d="M0 118Q430 112 518 165Q636 195 780 137V200H0Z"/><path fill="#eff6ff" d="M0 140Q480 118 578 183Q712 150 780 164V200H0Z"/>
+<path fill="#b6ceed" d="M498 196Q610 157 731 194Q625 180 498 196"/>
+</svg>

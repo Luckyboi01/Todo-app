@@ -23,8 +23,8 @@
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/zadlist-4d686fc2ca78ce7b.css">
-<link rel="preload" as="script" href="assets/zadlist-94d2e054d0d62b46.js">
+<link rel="stylesheet" href="assets/zadlist-a163cfb4507f599b.css">
+<link rel="preload" as="script" href="assets/zadlist-d248b81c9fc05316.js">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -51,7 +51,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.6</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.7</small></button></div>
 </aside>
 <main><button id="fold" aria-label="Toggle sidebar" data-i="menu"></button>
 <div id="notice" role="alert" hidden></div>
@@ -131,16 +131,6 @@
 <path d="M209 171q-5 12-44 8c-57-22-65 35 9 29 26-1 46-5 51-24" fill="url(#home-fur)"/>
 <path d="M163 180q-49-9-34 15 8 10 40 11l-8-9 7 1-11-10 7-1Z" fill="#fff7e4" stroke="none"/>
 <path d="M174 181l9 18 1-18m11-1 8 13 1-15" fill="#ce663a" stroke="none"/>
-</g>
-<g class="stride">
-<g class="brush"><path d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#home-fur)"/>
-<path d="M23 120Q18 94 28 95q10 1 10 22l-7-4-2 8Z" stroke="none"/>
-</g><g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
-<path d="M39 154C33 128 44 97 75 94Q106 94 125 105C154 104 179 112 182 137Q189 165 163 173Q137 178 110 171C86 168 50 187 39 154Z" fill="url(#home-fur)"/>
-<path d="M45 150Q75 165 107 158Q146 157 169 138Q175 167 153 172L111 169Q55 183 45 150" fill="url(#home-milk)" stroke="none"/>
-<path fill="#be673f" stroke="none" d="M71 96Q80 130 87 127L85 97M91 99Q102 133 107 120L106 101M115 105l12 17 1-15"/>
-<path class="leg near" d="M50 131Q36 150 52 166Q63 173 58 190C48 205 72 207 82 203Q90 195 74 190L81 165Q98 150 85 134" fill="url(#home-fur)"/>
-<path class="leg near" d="M141 139Q138 160 151 173L153 191Q144 205 167 205Q189 207 182 195L170 190Q164 181 172 161L175 145" fill="url(#home-milk)"/>
 </g>
 <g class="bob">
 <g class="look">
@@ -280,7 +270,7 @@
 <p>Your tasks stay in this browser. Back them up before switching devices or clearing site data.</p>
 <div class="offline-line"><small id="offline-state" role="status">Checking offline access…</small><button id="check-version">Check update</button></div>
 <details id="personal"><summary>Personalize &amp; notifications</summary>
-<div class="cols"><label>Colour theme<select id="palette"><option value="">Classic</option><option value="sakura">Sakura</option><option value="coast">Coastal blue</option><option value="honey">Honey</option><option value="glass">Liquid Glass</option></select></label><label>Cat background<select id="scenery"><option value="">Auto · local time</option><option value="day">Alpine</option><option value="sunset">Sunset</option><option value="night">Moonlight</option><option value="sea">Lighthouse Bay</option><option value="rain">Rainy Window · Lv 6</option><option value="field">Sunflower Field · Lv 8</option><option value="bloom">Cherry Grove</option></select></label></div>
+<div class="cols"><label>Colour theme<select id="palette"><option value="">Classic</option><option value="sakura">Sakura</option><option value="coast">Coastal blue</option><option value="honey">Honey</option><option value="glass">Liquid Glass</option></select></label><label>Cat background<select id="scenery"><option value="">Auto · local time</option><option value="day">Alpine</option><option value="sunset">Sunset</option><option value="night">Moonlight</option><option value="sea">Lighthouse Bay</option><option value="rain">Rainy Window · Lv 6</option><option value="field">Sunflower Field · Lv 8</option><option value="bloom">Cherry Grove</option><option value="aurora">Aurora Lake · Lv 11</option></select></label></div><button class="plain wide" data-action="openLevelRoadmap">Preview worlds</button>
 <div class="cols"><label>Accent<select id="accent"><option value="">Theme</option><option value="ocean">Ocean</option><option value="iris">Iris</option><option value="rose">Rose</option></select></label><label>Task spacing<select id="density"><option value="">Comfortable</option><option value="compact">Compact</option></select></label></div>
 <button id="notify" class="wide"></button><p id="notify-info" class="fine"></p>
 <div class="cols"><label>Effects quality<select id="quality"><option value="auto">Auto</option><option value="high">High</option><option value="low">Low</option></select></label><label><input type="checkbox" id="buzz"> Vibrate on completion</label></div>
@@ -302,12 +292,18 @@
 <button class="plain danger wide" data-action="hardReset">Wipe ZadList data</button>
 </section>
 <div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><a href="/contact/">Contact</a><a href="/terms/">Terms</a><a class="maker" href="https://www.instagram.com/blueheartsahil/" target="_blank" rel="noopener noreferrer" aria-label="Made by @blueheartsahil on Instagram, opens in a new tab"><span>Made by</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2"><rect x="4.5" y="4.5" width="15" height="15" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.7" cy="7.5" r="1.1" stroke="none" fill="white"/></svg>@blueheartsahil</a>
-<small>v3.6</small></div>
+<small>v3.7</small></div>
 </dialog>
 <dialog id="roadmap-overlay">
 <div class="dialog-title"><h2>Level rewards</h2><button data-close class="icon" aria-label="Close rewards" data-i="close"></button></div>
-<p>Earn 5 XP for adding a task, 5 XP for each completed step and 20 XP for completing a task.</p>
+<div class="switch37" id="reward-nav" aria-label="Reward categories" role="group"><button>Worlds</button><button>Accessories</button><button>Themes</button></div>
+<section id="look37" hidden>
+<div id="land37" aria-hidden="true"></div>
+<div class="caption37"><div><strong id="name37"></strong><small id="lock37"></small></div><button class="plain" id="back37">Back</button></div>
+<button class="primary wide" id="apply37">Use world</button>
+</section>
 <div id="roadmap"></div>
+<details class="how37"><summary>How to earn XP</summary><p>+5 for adding a task · +5 per completed step · +20 per completed task</p></details>
 </dialog>
 <dialog id="reward-overlay">
 <span class="medal" data-i="star"></span>
@@ -322,14 +318,15 @@
 </dialog>
 <dialog id="missions-overlay">
 <div class="dialog-title"><h2>Daily missions</h2><button class="icon" data-close data-i="close" aria-label="Close missions"></button></div>
-<div class="calendar-panel">
+<div class="switch37" id="daily-nav" role="group" aria-label="Daily progress"><button>Today</button><button>Streak</button></div>
+<div id="history37" hidden><div class="calendar-panel">
 <div class="streakline"><i data-i="fire"></i><b id="streak-text"></b><small id="best"></small></div>
 <div id="week"></div>
 <p id="ice"></p><p id="streak-help"></p>
 </div>
-<div id="goals"></div>
-<section class="daily-box"><strong id="daily-title"></strong><div id="gift-week"></div><button id="claim" class="primary wide"></button></section><details><summary>This month · consistency</summary><div id="month"></div><small>Green = active · Blue = protected</small></details><p class="fine">One treat per mission. New missions start at local midnight.</p>
-<button class="primary wide" id="see-pet"></button>
+<strong>This month</strong><div id="month"></div><small>Green = active · Blue = protected</small></div><div id="today37"><div id="goals"></div>
+<section class="daily-box"><strong id="daily-title"></strong><div id="gift-week"></div><button id="claim" class="primary wide"></button></section><p class="fine">One treat per mission. New missions start at local midnight.</p>
+</div><button class="primary wide" id="see-pet"></button>
 </dialog>
 <dialog id="pet-overlay">
 <div class="dialog-title"><h2>Your companion</h2><button class="icon" data-close data-i="close" aria-label="Close companion"></button></div>
@@ -394,16 +391,6 @@
 <path d="M209 171q-5 12-44 8c-57-22-65 35 9 29 26-1 46-5 51-24" fill="url(#room-fur)"/>
 <path d="M163 180q-49-9-34 15 8 10 40 11l-8-9 7 1-11-10 7-1Z" fill="#fff7e4" stroke="none"/>
 <path d="M174 181l9 18 1-18m11-1 8 13 1-15" fill="#ce663a" stroke="none"/>
-</g>
-<g class="stride">
-<g class="brush"><path d="M77 154C18 166 10 92 28 95c17 1 0 40 53 35Z" fill="url(#room-fur)"/>
-<path d="M23 120Q18 94 28 95q10 1 10 22l-7-4-2 8Z" stroke="none"/>
-</g><g fill="#cb7645"><path class="leg far" d="M69 154l13 37q19 10 0 13H65L48 161Z"/><path class="leg far" d="M158 154l12 37q19 10 0 13h-16l-17-43Z"/></g>
-<path d="M39 154C33 128 44 97 75 94Q106 94 125 105C154 104 179 112 182 137Q189 165 163 173Q137 178 110 171C86 168 50 187 39 154Z" fill="url(#room-fur)"/>
-<path d="M45 150Q75 165 107 158Q146 157 169 138Q175 167 153 172L111 169Q55 183 45 150" fill="url(#room-milk)" stroke="none"/>
-<path fill="#be673f" stroke="none" d="M71 96Q80 130 87 127L85 97M91 99Q102 133 107 120L106 101M115 105l12 17 1-15"/>
-<path class="leg near" d="M50 131Q36 150 52 166Q63 173 58 190C48 205 72 207 82 203Q90 195 74 190L81 165Q98 150 85 134" fill="url(#room-fur)"/>
-<path class="leg near" d="M141 139Q138 160 151 173L153 191Q144 205 167 205Q189 207 182 195L170 190Q164 181 172 161L175 145" fill="url(#room-milk)"/>
 </g>
 <g class="bob">
 <g class="look">
@@ -483,5 +470,5 @@
 <noscript>Please enable JavaScript to use ZadList.</noscript>
 <p id="rescue" style="text-align:center"><a href="/stable/">Trouble loading? Open the previous version</a></p>
 <script src="assets/zadlist-8bfabb00b9b43d94.js" defer></script>
-<script id="app-bundle" src="assets/zadlist-94d2e054d0d62b46.js" defer></script>
+<script id="app-bundle" src="assets/zadlist-d248b81c9fc05316.js" defer></script>
 </body></html>
