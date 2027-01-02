@@ -23,8 +23,8 @@
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/zadlist-ff2db9767fa9dcb7.css">
-<link rel="preload" as="script" href="assets/zadlist-b5af242217bdbab6.js">
+<link rel="stylesheet" href="assets/zadlist-41519d7004f1a926.css">
+<link rel="preload" as="script" href="assets/zadlist-5c2247151abf0c9f.js">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -52,7 +52,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.17</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.18</small></button></div>
 </aside>
 <main><button id="fold" aria-controls="side" aria-label="Toggle sidebar" data-i="menu"></button>
 <div id="notice" role="alert" hidden></div>
@@ -64,7 +64,7 @@
 <button class="icon" data-action="toggleSound" id="sound-btn" aria-label="Toggle sound"></button>
 </header>
 <div id="tabs" class="mobile"></div>
-<section class="hero" aria-label="Level progress">
+<div id="companion318"><section class="hero" aria-label="Level progress">
 <div class="journey">
 <div class="level"><span class="medal" data-i="star"></span><b id="level"></b></div>
 <div class="meter" role="progressbar" aria-label="Level XP"><span id="xp-bar"><i class="tide"></i><i class="foam"></i></span></div>
@@ -216,19 +216,19 @@
 <button id="pet-open"><span class="emblem fish" data-i="fish"></span><span><small>Treats</small><strong id="treats"></strong></span></button>
 <button id="insights-open"><span class="emblem bars39"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-7m7 7V5m7 14V9" stroke-width="3" stroke-linecap="round" stroke="currentColor"/></svg></span><strong>Insights</strong></button>
 </section>
-<form id="quick" autocomplete="off">
+</div><div id="capture318"><form id="quick" autocomplete="off">
 <i data-i="plus"></i><input id="quick-title" aria-label="Quick task title" placeholder="Add a task…">
 <button type="button" id="details" aria-label="Set category, due date and priority" class="icon" data-i="calendar"></button>
 <button class="primary" type="submit">Add task</button>
 </form>
 <button id="suggest-date" type="button" hidden></button>
 <button id="my-day" hidden><span>✦ &nbsp; My Day</span><span id="day-status"></span><span aria-hidden="true">›</span></button>
-<div id="task-actions"><button id="templates316"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 14h5"/></svg>My templates</button><button id="week317" aria-label="Weekly planner"><i data-i="calendar"></i> Week</button><button id="bulk316"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 6-7"/></svg>Select tasks</button></div>
-<div class="list-head">
+<div id="task-actions"><button id="templates316"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 14h5"/></svg>My templates</button><button id="week317" aria-label="Weekly and monthly planner"><i data-i="calendar"></i> Planner</button><button id="bulk316"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 6-7"/></svg>Select tasks</button></div>
+</div><div class="list-head">
 <h2 id="section"></h2><span id="count"></span>
-<label class="sort"><i data-i="sort"></i><span id="sort-label">My order</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">My order</option><option value="smart">Smart</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
+<button id="filters318" class="icon" aria-label="Filter tasks" title="Filter tasks"><svg viewBox="0 0 24 24"><path d="M3 6h18M6 12h12M10 18h4"/></svg></button><label class="sort"><i data-i="sort"></i><span id="sort-label">My order</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">My order</option><option value="smart">Smart</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
 </div>
-<section id="catchup" hidden aria-label="Reschedule overdue tasks"><div><strong id="batch-label"></strong><small>Repeating tasks and timed reminders stay unchanged.</small></div><button id="batch-now">Today</button><button id="batch-next">Tomorrow</button></section>
+<button id="clear318" hidden></button><section id="catchup" hidden aria-label="Reschedule overdue tasks"><div><strong id="batch-label"></strong><small>Repeating tasks and timed reminders stay unchanged.</small></div><button id="batch-now">Today</button><button id="batch-next">Tomorrow</button></section>
 <a id="update-note" hidden href="/update.html" target="_blank" rel="noopener">New version ready · Save edits and update →</a>
 <div id="swipe-tools" hidden><button id="sw-edit" class="plain">Edit</button><button id="sw-delete" class="danger">Delete</button><button id="sw-close" class="plain">Cancel</button></div><div id="task-list"></div>
 <div id="pager"></div>
@@ -242,10 +242,15 @@
 <form id="due-form"><label>Pick another date<input id="due-input" type="date" required></label><button class="primary wide">Set date</button></form>
 <p role="alert" id="due-error" class="danger"></p>
 </dialog>
+<dialog id="filter-overlay"><div class="dialog-title"><h2>Filter tasks</h2><button class="icon" data-i="close" data-close aria-label="Close filters"></button></div>
+<form id="filter-form"><div class="cols"><label>Priority<select id="priority318"><option value="">Any</option><option>High</option><option>Medium</option><option>Low</option></select></label><label>Due<select id="due318"><option value="">Any date</option><option value="overdue">Overdue</option><option value="today">Today</option><option value="next">Next 7 days</option><option value="none">No date</option></select></label></div>
+<div class="cols"><label>Tag<input id="tag318" placeholder="Any tag"></label><label>Max minutes<input id="max318" type="number" min="1" max="10080" placeholder="Any"></label></div>
+<label class="option-row"><input type="checkbox" id="pin318"> Pinned only</label><div class="dialog-actions"><button type="button" class="plain" id="reset318">Clear</button><button class="primary">Apply filters</button></div></form></dialog>
 <dialog id="planner-overlay">
-<div class="dialog-title"><h2>Weekly planner</h2><button class="icon" data-close aria-label="Close planner" data-i="close"></button></div>
+<div class="dialog-title"><h2>Planner</h2><button class="icon" data-close aria-label="Close planner" data-i="close"></button></div>
+<div class="switch37" id="period318"><button aria-pressed="true">Week</button><button aria-pressed="false">Month</button></div>
 <div class="row316"><button id="prev317" aria-label="Previous week">‹</button><button id="now317" title="Return to this week"></button><button id="next317" aria-label="Next week">›</button></div>
-<p class="fine" id="hint317" role="status"></p><div id="weekgrid"></div>
+<p class="fine" id="hint317" role="status"></p><div id="dow318" hidden><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><b>S</b></div><div id="weekgrid"></div>
 <div class="row316"><b id="day317"></b><button id="add317" class="plain">+ Add task</button></div>
 <div id="agenda317"></div><details id="inbox317"><summary>Other open tasks</summary><input type="search" placeholder="Find a task" aria-label="Search other tasks" id="filter317"><div id="pool317"></div></details>
 <button id="undo317" class="wide" hidden>Undo move</button>
@@ -264,6 +269,7 @@
 <div class="dialog-title"><h2 id="modal-title">New task</h2><button class="icon" data-close aria-label="Close task" data-i="close"></button></div>
 <div id="task-tools"><label><input type="checkbox" id="pin-task"> Pin to top</label><button class="plain" id="duplicate-task" type="button">Duplicate</button></div>
 <label>Task title<input id="inp-title" placeholder="What do you want to get done?" required></label>
+<div class="cols meta318"><label>Tags<input id="tags318" maxlength="200" placeholder="school, exam"></label><label>Minutes<input id="minutes318" type="number" min="1" max="10080" placeholder="Estimate"></label></div>
 <label>Notes<textarea id="notes317" rows="2" maxlength="4000" placeholder="Add details or a description"></textarea></label>
 <div class="cols"><label>Category<select id="inp-cat"></select></label><label>Priority<select id="inp-prio"><option>Low</option><option>Medium</option><option>High</option></select></label></div>
 <div class="cols date-fields"><label>Due date<input id="inp-date" type="date"></label><label>Repeat<select id="repeat"><option value="">Never</option><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option><option value="custom">Pick weekdays</option></select></label></div>
@@ -301,15 +307,16 @@
 <dialog id="settings-overlay">
 <div class="dialog-title"><h2>Settings</h2><button class="icon" data-close aria-label="Close settings" data-i="close"></button></div>
 <p>Your tasks stay in this browser. Back them up before switching devices or clearing site data.</p>
-<div class="offline-line"><small id="offline-state" role="status">Checking offline access…</small><button id="check-version">Check update</button></div>
+<p id="connection318" role="status"></p><div class="offline-line"><small id="offline-state" role="status">Checking offline access…</small><button id="check-version">Check update</button></div>
 <details id="personal"><summary>Personalize &amp; notifications</summary>
 <div id="gallery316" aria-label="Theme previews"></div><div class="cols"><label>Colour theme<select id="palette"><option value="">Classic</option><option value="sakura">Sakura</option><option value="coast">Coastal blue</option><option value="honey">Honey</option><option value="glass">Liquid Glass</option></select></label><label>Effects quality<select id="quality"><option value="auto">Auto</option><option value="high">High</option><option value="low">Low</option></select></label></div>
 <div class="cols"><label>Accent<select id="accent"><option value="">Theme</option><option value="ocean">Ocean</option><option value="iris">Iris</option><option value="rose">Rose</option></select></label><label>Task spacing<select id="density"><option value="">Comfortable</option><option value="compact">Compact</option></select></label></div>
 <button id="notify" class="wide"></button><p id="notify-info" class="fine"></p>
 <label class="buzz-row"><input type="checkbox" id="buzz"><span>Vibrate on completion</span></label>
-<button class="wide" id="motion-setting" aria-pressed="false">Reduce animations</button></details>
+<label class="buzz-row"><input type="checkbox" id="battery318"><span>Battery saver</span></label><button class="wide" id="motion-setting" aria-pressed="false">Reduce animations</button></details>
 <button id="install-app" hidden class="primary wide">Install ZadList</button>
 <details id="layout317"><summary>Dashboard &amp; categories</summary>
+<label>Dashboard order<select id="order318"><option value="">Miso first</option><option value="capture">Quick add first</option></select></label>
 <label class="option-row"><input type="checkbox" id="hide317"> Compact XP banner</label>
 <label class="option-row"><input type="checkbox" id="short317"> Compact daily shortcuts</label>
 <label>Category<select id="which317"></select></label>
@@ -332,13 +339,16 @@
 <small id="wipe-help" role="status">Hold for 2 seconds, then confirm to erase tasks, progress, backups and settings on this device.</small>
 </details>
 <div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><a href="/contact/">Contact</a><a href="/terms/">Terms</a><a class="maker" href="https://www.instagram.com/blueheartsahil/" target="_blank" rel="noopener noreferrer" aria-label="Made by @blueheartsahil on Instagram, opens in a new tab"><span>Made by</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2"><rect x="4.5" y="4.5" width="15" height="15" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.7" cy="7.5" r="1.1" stroke="none" fill="white"/></svg>@blueheartsahil</a>
-<small>v3.17</small></div>
+<small>v3.18</small></div>
 </dialog>
 <dialog id="insights-overlay">
 <div class="dialog-title"><h2>Productivity</h2><button class="icon" data-close data-i="close" aria-label="Close insights"></button></div>
 <div class="switch37" id="range39" role="group" aria-label="Time range"><button>Last 7 days</button><button>Last 30 days</button></div>
 <div id="stats39"><div><b id="done39"></b>Tasks done</div><div><b id="steps39"></b>Steps done</div><div><b id="active39"></b>Active days</div></div>
 <section id="plot39"><strong>Completed tasks</strong><p id="delta39"></p><div id="bars39" role="group" aria-label="Task activity"></div><div id="detail39" aria-live="polite"></div></section>
+<section id="target318"><div class="row316"><b>Weekly goal</b><button id="goal-edit">Set goal</button></div>
+<small id="goal-text"></small><progress id="goal-meter" aria-label="Weekly task progress" hidden></progress>
+<form id="goal-form" hidden><label>Tasks per week<input type="number" min="1" max="9999" id="goal-value" required></label><div class="row316"><button class="primary">Save goal</button><button id="goal-off" type="button">Remove</button></div></form></section>
 <details id="heat317"><summary>Activity heatmap</summary><div id="squares317"></div><small id="heat-label" role="status"></small></details>
 <details id="report316"><summary>Monthly report</summary><div class="row316"><button id="prior316" aria-label="Earlier month">‹</button><strong id="label316"></strong><button id="later316" aria-label="Later month">›</button></div><p id="totals316"></p><b>Completed by category</b><div id="chart316"></div><small>Category counts use tasks still in Completed with a recorded completion date.</small></details>
 <div id="recap"><strong>Weekly recap</strong><p id="week-text"></p><small id="record"></small></div><p id="tip39"></p><button class="primary wide" id="next39"></button>
@@ -398,5 +408,5 @@
 <noscript>Please enable JavaScript to use ZadList.</noscript>
 <p id="rescue" style="text-align:center"><a href="/stable/">Trouble loading? Open the previous version</a></p>
 <script src="assets/zadlist-8bfabb00b9b43d94.js" defer></script>
-<script id="app-bundle" src="assets/zadlist-b5af242217bdbab6.js" defer></script>
+<script id="app-bundle" src="assets/zadlist-5c2247151abf0c9f.js" defer></script>
 </body></html>
