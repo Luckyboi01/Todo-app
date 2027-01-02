@@ -23,8 +23,8 @@
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/zadlist-dec4f22b55d70dc5.css">
-<link rel="preload" as="script" href="assets/zadlist-67f89efccbc39c30.js">
+<link rel="stylesheet" href="assets/zadlist-e3335faddc7b5d6a.css">
+<link rel="preload" as="script" href="assets/zadlist-cd4791a444c7ec32.js">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -52,7 +52,7 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.13</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.14</small></button></div>
 </aside>
 <main><button id="fold" aria-controls="side" aria-label="Toggle sidebar" data-i="menu"></button>
 <div id="notice" role="alert" hidden></div>
@@ -237,7 +237,7 @@
 <dialog id="schedule-overlay">
 <div class="dialog-title"><h2>Due date</h2><button class="icon" data-close aria-label="Close due date" data-i="close"></button></div>
 <p id="schedule-title"></p>
-<div class="row dates"><button id="due-today">Today</button><button id="due-tomorrow">Tomorrow</button><button id="due-clear">No date</button></div>
+<div class="row dates"><button id="due-today">Today</button><button id="due-tomorrow">Tomorrow</button><button id="due-sat">Next Sat</button><button id="due-mon">Next Mon</button><button id="due-clear">No date</button></div>
 <form id="due-form"><label>Pick another date<input id="due-input" type="date" required></label><button class="primary wide">Set date</button></form>
 <p role="alert" id="due-error" class="danger"></p>
 </dialog>
@@ -247,7 +247,7 @@
 <label>Task title<input id="inp-title" placeholder="What do you want to get done?" required></label>
 <div class="cols"><label>Category<select id="inp-cat"></select></label><label>Priority<select id="inp-prio"><option>Low</option><option>Medium</option><option>High</option></select></label></div>
 <div class="cols date-fields"><label>Due date<input id="inp-date" type="date"></label><label>Repeat<select id="repeat"><option value="">Never</option><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option><option value="custom">Pick weekdays</option></select></label></div>
-<div class="row dates"><button id="date-now">Today</button><button id="date-next">Tomorrow</button><button id="date-none">No date</button></div>
+<div class="row dates"><button id="date-now">Today</button><button id="date-next">Tomorrow</button><button id="date-sat">Next Sat</button><button id="date-mon">Next Mon</button><button id="date-none">No date</button></div>
 <fieldset id="weekdays" hidden><legend>Repeat after the first due date</legend><div id="weekday-row"></div></fieldset>
 <details id="alarm-options"><summary>Time &amp; reminder</summary>
 <div class="cols date-fields"><label>Due time<input type="time" id="alarm-time"></label><label>Remind me<select id="alarm-lead"><option value="">Off</option><option value="0">At due time</option><option value="10">10 min before</option><option value="30">30 min before</option><option value="60">1 hour before</option></select></label></div>
@@ -306,7 +306,7 @@
 <small id="wipe-help" role="status">Hold for 2 seconds, then confirm to erase tasks, progress, backups and settings on this device.</small>
 </details>
 <div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><a href="/contact/">Contact</a><a href="/terms/">Terms</a><a class="maker" href="https://www.instagram.com/blueheartsahil/" target="_blank" rel="noopener noreferrer" aria-label="Made by @blueheartsahil on Instagram, opens in a new tab"><span>Made by</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2"><rect x="4.5" y="4.5" width="15" height="15" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.7" cy="7.5" r="1.1" stroke="none" fill="white"/></svg>@blueheartsahil</a>
-<small>v3.13</small></div>
+<small>v3.14</small></div>
 </dialog>
 <dialog id="insights-overlay">
 <div class="dialog-title"><h2>Productivity</h2><button class="icon" data-close data-i="close" aria-label="Close insights"></button></div>
@@ -504,5 +504,5 @@
 <noscript>Please enable JavaScript to use ZadList.</noscript>
 <p id="rescue" style="text-align:center"><a href="/stable/">Trouble loading? Open the previous version</a></p>
 <script src="assets/zadlist-8bfabb00b9b43d94.js" defer></script>
-<script id="app-bundle" src="assets/zadlist-67f89efccbc39c30.js" defer></script>
+<script id="app-bundle" src="assets/zadlist-cd4791a444c7ec32.js" defer></script>
 </body></html>
