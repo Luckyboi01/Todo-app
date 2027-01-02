@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="200" viewBox="0 0 780 200">
 <style>
-  @keyframes bend{from{transform:skewX(1.5deg)}to{transform:skewX(-3deg)}}
-  @keyframes water{0%{opacity:.1;transform:translateX(-17px)}50%{opacity:.92}100%{opacity:.05;transform:translateX(18px)}}
+  @keyframes bend{from{transform:skewX(3deg)}to{transform:skewX(-4.5deg)}}
+  @keyframes water{0%{opacity:.1;transform:translate(19px,-1px)}50%{opacity:.92}100%{opacity:.05;transform:translate(-24px,3px)}}
   #tree path,#b circle{transform-box:fill-box;transform-origin:50% 100%;animation:bend 2.9s ease-in-out infinite alternate}
   #b circle:nth-child(even){animation-delay:-1.4s}
   @keyframes cloudTravel{from{transform:translateX(-80px)}to{transform:translateX(90px)}}
-  g[opacity=".76"] path{animation:cloudTravel 32s ease-in-out infinite alternate}
-  .flow{animation:water 3.2s linear infinite}.current{animation:water 2.2s linear -1s infinite}
+  g[opacity=".76"] path{animation:cloudTravel 18s ease-in-out infinite alternate}
+  .flow{animation:water 3.5s linear -1s infinite}.current{animation:water 2.2s linear -1s infinite}
   </style><defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b7e4da"/><stop offset=".7" stop-color="#fcf0c9"/></linearGradient>
  <linearGradient id="fade"><stop stop-color="#e2f4e9"/><stop offset=".23" stop-color="#e2f4e9" stop-opacity=".97"/><stop offset=".56" stop-color="#e2f4e9" stop-opacity="0"/></linearGradient>
@@ -28,7 +28,7 @@
 <path d="M140 84q68 16 119-1l52-13 53 22 29 5 46 25 51 5 71-32 28 1 80-33 30 9 85-29v114H140z" fill="#71b1a1"/>
 <path d="M108 95q156-50 261 10l77 28 65-3q73-22 162-39l128-23v108H108z" fill="#489285"/>
 <path d="M244 133h433v67H182z" fill="#acdaca"/>
-<path class="current" stroke="#fff" opacity=".6" fill="none" d="M430 151h28m6-6h18m-60-5h20m33 10h17"/><path class="flow" d="M428 137h105l-49 4 34 3-70 3 37 3-42 3h-54l65-8-32-3 48-2z" fill="#fff7ce"/>
+<path class="current" stroke="#fff" opacity=".6" fill="none" d="M430 151h28m6-6h18m-60-5h20m33 10h17M462 157h18m15-4h15M502 145h18m-6-7h15M410 155h12"/><path class="flow" d="M428 137h105l-49 4 34 3-70 3 37 3-42 3h-54l65-8-32-3 48-2z" fill="#fff7ce"/>
 <path d="M172 113q88-20 156 4l93 23-99 8-147-9zM524 138l83-25 103-34 76 18v57z" fill="#307867"/>
 <g fill="#347d69">
  <use href="#grove" transform="translate(289 90) scale(.8)"/><use href="#grove" transform="translate(321 105) scale(.58)"/><use href="#grove" transform="translate(347 116) scale(.37)"/>
@@ -43,4 +43,4 @@
 <g fill="#cfe27e"><path d="M485 195l-6-13 11 10 6-16-1 16 11-8-7 12zm216-28-4-15 9 10 5-20v17l11-6-10 14zm-163 10-6-9 10 5 3-12 2 14z"/></g>
 <use href="#flower" x="516" y="174"/><use href="#flower" x="558" y="165"/><use href="#flower" x="568" y="180"/><use href="#flower" x="645" y="184"/><use href="#flower" x="714" y="169"/><use href="#flower" x="735" y="182"/>
 <path fill="url(#fade)" d="M0 0h780v200H0z"/>
-</svg>
+<g stroke="#347d69" stroke-width="1.5" fill="none"><path d="M520 177q-4-18-12-21m12 21 2-26m-2 26q3-13 11-19M727 185l-5-22m5 22 11-25"/></g><g fill="#eb9971"><path d="M505 154q2-5 6 1t-6-1M519 153q2-8 6-2t-6 2M720 165q-4-9 3-7t-3 7"/></g><g stroke="#fff3c3" opacity=".75" stroke-linecap="round" stroke-width="2"><path d="M493 143h14m12 0h6m7-7h14m-32 10h16"/></g></svg>
