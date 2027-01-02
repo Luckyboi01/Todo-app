@@ -23,8 +23,8 @@
 <meta name="theme-color" content="#147455">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/zadlist-0f234f952606f437.css">
-<link rel="preload" as="script" href="assets/zadlist-94a6c27dac8bacff.js">
+<link rel="stylesheet" href="assets/zadlist-dec4f22b55d70dc5.css">
+<link rel="preload" as="script" href="assets/zadlist-67f89efccbc39c30.js">
 <script type="application/ld+json">
 {
 "@context":"https://schema.org",
@@ -52,9 +52,9 @@
 <nav id="views"></nav>
 <div class="category-head">Categories<button id="add-cat" class="icon" aria-label="Add category" data-i="plus"></button></div>
 <div id="categories"></div>
-<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.12</small></button></div>
+<div class="foot"><a class="guide-link" href="/guides/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guides &amp; templates</a><button data-action="openSettings"><i data-i="settings"></i>Settings <small>v3.13</small></button></div>
 </aside>
-<main><button id="fold" aria-label="Toggle sidebar" data-i="menu"></button>
+<main><button id="fold" aria-controls="side" aria-label="Toggle sidebar" data-i="menu"></button>
 <div id="notice" role="alert" hidden></div>
 <header>
 <button id="menu" class="icon mobile" aria-label="Open menu" data-i="menu"></button>
@@ -225,7 +225,7 @@
 <button id="my-day" hidden><span>✦ &nbsp; My Day</span><span id="day-status"></span><span aria-hidden="true">›</span></button>
 <div class="list-head">
 <h2 id="section"></h2><span id="count"></span>
-<label class="sort"><i data-i="sort"></i><span id="sort-label">My order</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">My order</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
+<label class="sort"><i data-i="sort"></i><span id="sort-label">My order</span><i data-i="down"></i><select id="sort" aria-label="Sort by"><option value="new">My order</option><option value="smart">Smart</option><option value="due">Due date</option><option value="priority">Priority</option><option value="az">A to Z</option></select></label>
 </div>
 <section id="catchup" hidden aria-label="Reschedule overdue tasks"><div><strong id="batch-label"></strong><small>Repeating tasks and timed reminders stay unchanged.</small></div><button id="batch-now">Today</button><button id="batch-next">Tomorrow</button></section>
 <a id="update-note" hidden href="/update.html" target="_blank" rel="noopener">New version ready · Save edits and update →</a>
@@ -243,6 +243,7 @@
 </dialog>
 <dialog id="modal-overlay">
 <div class="dialog-title"><h2 id="modal-title">New task</h2><button class="icon" data-close aria-label="Close task" data-i="close"></button></div>
+<div id="task-tools"><label><input type="checkbox" id="pin-task"> Pin to top</label><button class="plain" id="duplicate-task" type="button">Duplicate</button></div>
 <label>Task title<input id="inp-title" placeholder="What do you want to get done?" required></label>
 <div class="cols"><label>Category<select id="inp-cat"></select></label><label>Priority<select id="inp-prio"><option>Low</option><option>Medium</option><option>High</option></select></label></div>
 <div class="cols date-fields"><label>Due date<input id="inp-date" type="date"></label><label>Repeat<select id="repeat"><option value="">Never</option><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option><option value="custom">Pick weekdays</option></select></label></div>
@@ -288,32 +289,31 @@
 <label class="buzz-row"><input type="checkbox" id="buzz"><span>Vibrate on completion</span></label>
 <button class="wide" id="motion-setting" aria-pressed="false">Reduce animations</button></details>
 <button id="install-app" hidden class="primary wide">Install ZadList</button>
-<button id="open-history" class="wide"><span>Recovery history<small id="history-label"></small></span><span aria-hidden="true">›</span></button>
+<details open id="data-group"><summary>Backups &amp; recovery</summary><button id="open-history" class="wide"><span>Recovery history<small id="history-label"></small></span><span aria-hidden="true">›</span></button>
 <p id="backup-tip" class="fine"></p>
 <button class="primary wide" data-action="backup">Download backup</button>
 <button class="plain wide" data-action="restore">Restore backup</button>
 <input type="file" accept=".json,application/json" id="restore-file" hidden><p id="restore-msg" role="status"></p>
 <button id="open-bin" class="wide">Recently deleted</button>
-<section class="privacy-box" aria-label="Privacy settings">
-<h3>Privacy</h3>
+</details><details open class="privacy-box"><summary>Privacy &amp; ads</summary>
 <button id="ad-choice" class="plain wide">Remove ads</button><p id="ad-info" role="status">This sample runs locally. No ad network is contacted.</p>
 <label hidden id="analytics-setting"><input disabled type="checkbox" id="metrics"> Share usage with Google Analytics (optional cookies).</label>
-</section>
-<section class="reset-box"><h3>Reset options</h3>
+</details>
+<details class="reset-box"><summary>Reset options</summary>
 <button type="button" class="wide" id="reset-xp" aria-describedby="reset-help"><span>Hold to reset level &amp; XP</span><span class="liquid" aria-hidden="true">Hold to reset level &amp; XP</span></button>
 <small id="reset-help" role="status">Hold for 2 seconds. Tasks and streaks stay. Level rewards lock again.</small>
 <button type="button" class="wide" id="wipe-data" aria-describedby="wipe-help"><span>Hold to wipe ZadList data</span><span class="liquid" aria-hidden="true">Hold to wipe ZadList data</span></button>
 <small id="wipe-help" role="status">Hold for 2 seconds, then confirm to erase tasks, progress, backups and settings on this device.</small>
-</section>
+</details>
 <div class="resource-links"><a href="/about/" target="_blank" rel="noopener">About &amp; support</a><a href="/privacy/" target="_blank" rel="noopener">Privacy</a><a href="/contact/">Contact</a><a href="/terms/">Terms</a><a class="maker" href="https://www.instagram.com/blueheartsahil/" target="_blank" rel="noopener noreferrer" aria-label="Made by @blueheartsahil on Instagram, opens in a new tab"><span>Made by</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2"><rect x="4.5" y="4.5" width="15" height="15" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.7" cy="7.5" r="1.1" stroke="none" fill="white"/></svg>@blueheartsahil</a>
-<small>v3.12</small></div>
+<small>v3.13</small></div>
 </dialog>
 <dialog id="insights-overlay">
 <div class="dialog-title"><h2>Productivity</h2><button class="icon" data-close data-i="close" aria-label="Close insights"></button></div>
 <div class="switch37" id="range39" role="group" aria-label="Time range"><button>Last 7 days</button><button>Last 30 days</button></div>
 <div id="stats39"><div><b id="done39"></b>Tasks done</div><div><b id="steps39"></b>Steps done</div><div><b id="active39"></b>Active days</div></div>
 <section id="plot39"><strong>Completed tasks</strong><p id="delta39"></p><div id="bars39" role="group" aria-label="Task activity"></div><div id="detail39" aria-live="polite"></div></section>
-<p id="tip39"></p><button class="primary wide" id="next39"></button>
+<div id="recap"><strong>Weekly recap</strong><p id="week-text"></p><small id="record"></small></div><p id="tip39"></p><button class="primary wide" id="next39"></button>
 <small class="note39">Based on activity saved in this browser. Days without records count as zero.</small>
 </dialog>
 <dialog id="roadmap-overlay">
@@ -504,5 +504,5 @@
 <noscript>Please enable JavaScript to use ZadList.</noscript>
 <p id="rescue" style="text-align:center"><a href="/stable/">Trouble loading? Open the previous version</a></p>
 <script src="assets/zadlist-8bfabb00b9b43d94.js" defer></script>
-<script id="app-bundle" src="assets/zadlist-94a6c27dac8bacff.js" defer></script>
+<script id="app-bundle" src="assets/zadlist-67f89efccbc39c30.js" defer></script>
 </body></html>
