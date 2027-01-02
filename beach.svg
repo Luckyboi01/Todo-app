@@ -14,4 +14,4 @@
 <path fill="#fff0c2" d="M0 161Q412 126 560 166T780 152V200H0Z"/>
 <use href="#p" transform="translate(763 174) scale(1.02)"/><use href="#p" transform="translate(463 145) scale(-.68 .68)"/>
 <path fill="#f58961" d="M675 176l8 6 10-3-6 8 5 8-10-4-8 5 2-9-8-6 10 1Z"/><path stroke="#e7bb79" stroke-linecap="round" stroke-width="3" d="M523 183h4m13-5h3m164 9h5m11-12h3m-172 16h8"/>
-</svg>
+<g transform="translate(506 163) rotate(-18)"><path fill="#ffac99" stroke="#e27c6b" d="M0 9Q-20-7-7-9Q-1-16 5-10Q21-9 4 9Z"/><path fill="none" stroke="#fff1be" stroke-width="2" d="M1 6l-7-13M2 6V-9m1 15 5-12"/></g><path fill="none" stroke="#fffbe5" stroke-width="2" d="M492 132q42-6 82 8m78 1q41 2 61-11"/></svg>

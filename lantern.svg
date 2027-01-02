@@ -23,4 +23,4 @@
 <path fill="none" stroke="#512c47" stroke-width="2.5" d="M0 152H780M0 164H780M0 179H780M0 198H780M544 152l-44 48m90-48-15 48m65-48 18 48m27-48 52 48"/>
 <path stroke="#cf795c" d="M490 166h77m94 15h76m-8-27h44m-207 0h63"/>
 <path d="M736 165V69m-24 96h48" stroke="#352144" stroke-width="8"/><use href="#lamp" transform="translate(735 95) scale(1.7)"/>
-</svg>
+<g stroke="#ffbf7a" stroke-linecap="round" opacity=".76" stroke-width="2"><path d="M518 124h24m-17 5h10m-14 5h20m-12 6h6M667 123h23m-19 7h11m-15 6h20m-12 6h8"/></g><g fill="#ffd486"><circle cx="481" cy="166" r="2"/><circle cx="490" cy="181" r="2"/><circle cx="719" cy="181" r="2"/><circle cx="699" cy="166" r="2"/></g></svg>

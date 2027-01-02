@@ -14,4 +14,4 @@
 <use href="#cloud" x="436" y="173"/><use href="#cloud" x="651" y="178"/>
 <path fill="#5d528d" d="M433 191Q599 123 780 169L745 200H472Z"/><ellipse cx="610" cy="178" rx="166" ry="25" fill="#64b18e"/><ellipse cx="607" cy="172" rx="164" ry="22" fill="#aaeb9a"/>
 <path fill="#ff91c4" d="M720 178l-9-17 13 4 6-11 3 14 12-3-8 13Zm-216 0-10-11 10 2 4-12 5 12 9-4-4 13Z"/>
-</svg>
+<g stroke="#534e92" stroke-width="1.5"><path fill="#7edbef" d="M534 169l-6-22 6-10 6 10Z"/><path fill="#d6b4fc" d="M543 169l-3-14 5-6 4 9ZM684 173l-5-21 8-10 5 11Z"/></g><path d="M534 141v15m152-10-2 14" stroke="white" stroke-width="2"/></svg>

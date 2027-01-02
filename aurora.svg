@@ -18,4 +18,4 @@
 <use href="#pine" transform="translate(466 67)"/><use href="#pine" transform="translate(490 92) scale(.7)"/><use href="#pine" transform="translate(747 46) scale(1.7)"/><use href="#pine" transform="translate(714 83)"/><use href="#pine" transform="translate(770 83) scale(1.2)"/>
 <path fill="#c3e5fa" d="M0 118Q430 112 518 165Q636 195 780 137V200H0Z"/><path fill="#eff6ff" d="M0 140Q480 118 578 183Q712 150 780 164V200H0Z"/>
 <path fill="#b6ceed" d="M498 196Q610 157 731 194Q625 180 498 196"/>
-</svg>
+<g fill="#8eb0de" transform="rotate(-14 530 178)"><ellipse cx="492" cy="180" rx="5" ry="3"/><ellipse cx="501" cy="186" rx="5" ry="3"/><ellipse cx="514" cy="179" rx="5" ry="3"/><ellipse cx="527" cy="183" rx="5" ry="3"/></g><g fill="#fff" opacity=".9"><path d="M544 28l2 8 7 2-7 2-2 8-2-8-7-2 7-2ZM709 43l1 6 6 1-6 1-1 6-1-6-6-1 6-1Z"/></g></svg>

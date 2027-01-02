@@ -20,4 +20,4 @@
 <use href="#fern" x="476" y="160"/><use href="#fern" x="745" y="188"/>
 <use href="#cap" x="493" y="175"/><use href="#cap" x="705" y="172"/><use href="#cap" transform="translate(727 172) scale(.65)"/><use href="#cap" transform="translate(516 185) scale(.6)"/>
 <path fill="#f7ff97" d="M503 76h3v3h-3zM721 65h3v3h-3zM593 40h3v3h-3zM487 123h3v3h-3zM680 93h3v3h-3z"/>
-</svg>
+<path fill="none" stroke="#419675" stroke-width="2" d="M482 2q-6 41 19 57M706 0q19 43-1 64"/><path fill="#6dd2a5" d="M487 39q-15 0-11-13 11 1 11 13M494 49q-2-11 9-14 2 13-9 14M714 35q-13-4-10-17 12 4 10 17M710 52q4-15 15-14-1 14-15 14"/><g fill="#b5fff6" opacity=".6"><circle cx="516" cy="138" r="6"/><circle cx="526" cy="136" r="8"/><circle cx="540" cy="138" r="5"/><circle cx="551" cy="139" r="9"/><circle cx="562" cy="140" r="6"/></g></svg>
